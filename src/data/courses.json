@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "ntu-ics-yu",
+    "subject": "計算機概論",
+    "title": "計算機概論",
+    "instructor": "于天立",
+    "school": "國立臺灣大學 電機系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/101S210",
+    "fee": "free",
+    "year": 2012,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "計概",
+      "C",
+      "C++",
+      "Introduction to Computer"
+    ],
+    "verifyText": "于天立",
+    "ai": {
+      "summary": "專為電機系大一設計的計概，涵蓋資料、系統、科學三大類主題，同時重視 C/C++ 程式技巧，是理工科系的標準入門版本。",
+      "difficulty": 3,
+      "targets": [
+        "電機／資工系大一預習",
+        "想同時打好 C/C++ 基礎的理工生"
+      ],
+      "topics": [
+        "資料儲存與資料結構",
+        "計算機結構與作業系統",
+        "電腦網路",
+        "演算法與程式語言",
+        "人工智慧概論"
+      ],
+      "style": [
+        "觀念導向",
+        "程式實作導向",
+        "系統性講授"
+      ],
+      "duration": "一學期課程（11 個單元）"
+    },
+    "yearLabel": "101 學年度"
+  },
+  {
+    "id": "cs50x-2026",
+    "subject": "計算機概論",
+    "title": "CS50x 2026：Introduction to Computer Science",
+    "instructor": "David J. Malan",
+    "school": "Harvard University",
+    "platform": "CS50",
+    "platformLabel": "Harvard CS50 × edX",
+    "url": "https://cs50.harvard.edu/x/2026/",
+    "fee": "free",
+    "year": 2026,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "計概",
+      "C",
+      "Python",
+      "SQL",
+      "JavaScript",
+      "哈佛",
+      "edX"
+    ],
+    "verifyText": "CS50",
+    "ai": {
+      "summary": "哈佛最受歡迎的計概課，從 Scratch 一路帶到 C、Python、SQL 與網頁，教學演示精彩但作業份量重，適合想認真跨入資訊領域的人。",
+      "difficulty": 3,
+      "targets": [
+        "零基礎但想轉資工／資管",
+        "雙主修或輔系資訊的學生"
+      ],
+      "topics": [
+        "Scratch 與 C 語言",
+        "記憶體與資料結構",
+        "演算法",
+        "Python 與 SQL",
+        "HTML／CSS／JavaScript 與 Flask"
+      ],
+      "style": [
+        "演示生動",
+        "程式實作導向",
+        "作業份量重"
+      ],
+      "duration": "約 11 週（自訂進度）"
+    },
+    "feeNote": "課程免費；同步於 edX 開課，edX 認證證書需付費"
+  },
+  {
+    "id": "mit-6100l",
+    "subject": "Python 程式設計",
+    "title": "Introduction to CS and Programming using Python（6.100L）",
+    "instructor": "Ana Bell",
+    "school": "MIT",
+    "platform": "OCW",
+    "platformLabel": "MIT OCW",
+    "url": "https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/",
+    "fee": "free",
+    "year": 2022,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "Python",
+      "程式設計",
+      "計概",
+      "麻省理工"
+    ],
+    "verifyText": "6.100L",
+    "ai": {
+      "summary": "MIT 給零經驗學生的完整學期 Python 課，進度比 6.0001 放慢，但每個觀念都搭配大量小練習，能扎實建立程式思維。",
+      "difficulty": 3,
+      "targets": [
+        "資工／電機系預習",
+        "想扎實學程式思維的各科系學生"
+      ],
+      "topics": [
+        "分支與迴圈",
+        "函式與遞迴",
+        "串列、字典與可變性",
+        "物件導向",
+        "演算法複雜度"
+      ],
+      "style": [
+        "觀念導向",
+        "大量小練習",
+        "程式實作導向"
+      ],
+      "duration": "完整一學期（每週 2 堂、每堂 1.5 小時）"
+    }
+  },
+  {
+    "id": "py4e-coursera",
+    "subject": "Python 程式設計",
+    "title": "Programming for Everybody（Getting Started with Python）",
+    "instructor": "Charles Severance",
+    "school": "University of Michigan",
+    "platform": "Coursera",
+    "platformLabel": "Coursera",
+    "url": "https://www.coursera.org/learn/python",
+    "fee": "paid",
+    "year": 2016,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "Python",
+      "程式設計",
+      "Py4E",
+      "入門"
+    ],
+    "verifyText": "Python",
+    "ai": {
+      "summary": "名副其實「給所有人」的 Python 入門，幾乎不碰數學、節奏輕鬆，最適合從來沒寫過程式的人。",
+      "difficulty": 1,
+      "targets": [
+        "文學院／商管零基礎",
+        "完全沒寫過程式的人"
+      ],
+      "topics": [
+        "安裝 Python 與第一支程式",
+        "變數與運算式",
+        "條件判斷",
+        "函式",
+        "迴圈與迭代"
+      ],
+      "style": [
+        "節奏輕鬆",
+        "避開數學",
+        "自動批改作業"
+      ],
+      "duration": "約 17 小時"
+    },
+    "yearLabel": "約 2016",
+    "feeNote": "Coursera 自 2025 年 8 月起免費僅能預覽第一單元，完整修讀需付費"
+  },
+  {
+    "id": "cs50p",
+    "subject": "Python 程式設計",
+    "title": "CS50P：Introduction to Programming with Python",
+    "instructor": "David J. Malan",
+    "school": "Harvard University",
+    "platform": "CS50",
+    "platformLabel": "Harvard CS50 × edX",
+    "url": "https://cs50.harvard.edu/python/",
+    "fee": "free",
+    "year": 2022,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "Python",
+      "程式設計",
+      "哈佛",
+      "CS50",
+      "edX"
+    ],
+    "verifyText": "CS50",
+    "ai": {
+      "summary": "CS50 專攻 Python 的版本，除了基本語法，還教測試、例外處理與函式庫，題目貼近真實情境，學完就能寫小工具。",
+      "difficulty": 2,
+      "targets": [
+        "想專攻 Python 的各科系初學者",
+        "有資料處理或自動化需求的人"
+      ],
+      "topics": [
+        "函式與變數",
+        "條件與迴圈",
+        "例外處理",
+        "函式庫與單元測試",
+        "正規表達式與物件導向"
+      ],
+      "style": [
+        "程式實作導向",
+        "題目貼近生活",
+        "演示生動"
+      ],
+      "duration": "約 16 小時影片／10 週"
+    },
+    "feeNote": "課程免費；同步於 edX 開課，edX 認證證書需付費"
+  },
+  {
+    "id": "ntu-calc-weng",
+    "subject": "微積分",
+    "title": "微積分（非理工科）",
+    "instructor": "翁秉仁",
+    "school": "國立臺灣大學 數學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/103S121",
+    "fee": "free",
+    "year": 2014,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "Calculus",
+      "非理工",
+      "商管"
+    ],
+    "verifyText": "翁秉仁",
+    "ai": {
+      "summary": "台大為非理工科系開的微積分，重視直觀理解與應用而非繁瑣證明，是文組轉商管、社科學生補微積分的首選。",
+      "difficulty": 2,
+      "targets": [
+        "商管／社科／生科等非理工科系",
+        "文組轉商管需要補微積分的人"
+      ],
+      "topics": [
+        "基本函數與極限",
+        "微分及其應用",
+        "積分及其應用",
+        "函數的逼近",
+        "多變數微積分入門"
+      ],
+      "style": [
+        "觀念導向",
+        "重直觀理解",
+        "應用取向"
+      ],
+      "duration": "上下兩學期"
+    },
+    "yearLabel": "103 學年度"
+  },
+  {
+    "id": "nycu-calc-juang",
+    "subject": "微積分",
+    "title": "微積分（一）",
+    "instructor": "莊重",
+    "school": "國立陽明交通大學 應用數學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/course_detail-v.php?bgid=1&gid=1&nid=9",
+    "fee": "free",
+    "year": 2007,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "Calculus",
+      "交大",
+      "轉學考"
+    ],
+    "verifyText": "莊重",
+    "ai": {
+      "summary": "台灣開放式課程聯盟中瀏覽量最高的微積分課程之一，依理工科標準內容授課，板書推導步驟清楚，很多人拿來準備轉學考。",
+      "difficulty": 3,
+      "targets": [
+        "理工科系大一",
+        "準備轉學考或研究所的人"
+      ],
+      "topics": [
+        "函數與模型",
+        "極限與導數",
+        "微分法則與應用",
+        "積分與基本定理",
+        "積分技巧"
+      ],
+      "style": [
+        "板書推導",
+        "步驟清楚",
+        "題目演練多"
+      ],
+      "duration": "一學期課程"
+    }
+  },
+  {
+    "id": "mit-1801sc",
+    "subject": "微積分",
+    "title": "Single Variable Calculus（18.01SC）",
+    "instructor": "David Jerison",
+    "school": "MIT",
+    "platform": "OCW",
+    "platformLabel": "MIT OCW",
+    "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "fee": "free",
+    "year": 2010,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "Calculus",
+      "麻省理工",
+      "自學"
+    ],
+    "verifyText": "18.01",
+    "ai": {
+      "summary": "MIT 專為自學者重新編排的單變數微積分，除了正式講課，還有習題課影片、詳解與考古題，是最完整的英文自學套件。",
+      "difficulty": 4,
+      "targets": [
+        "物理／工程／理工科系",
+        "想要完整自學系統的人"
+      ],
+      "topics": [
+        "微分",
+        "微分的應用",
+        "積分",
+        "積分技巧",
+        "無窮級數"
+      ],
+      "style": [
+        "正統大學講授",
+        "附習題課影片",
+        "數學推導多"
+      ],
+      "duration": "MIT 預估約 150 小時（含練習）"
+    }
+  },
+  {
+    "id": "coursera-ghrist-calc",
+    "subject": "微積分",
+    "title": "Calculus: Single Variable Part 1 – Functions",
+    "instructor": "Robert Ghrist",
+    "school": "University of Pennsylvania",
+    "platform": "Coursera",
+    "platformLabel": "Coursera",
+    "url": "https://www.coursera.org/learn/single-variable-calculus",
+    "fee": "paid",
+    "year": 2016,
+    "language": "en",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "Calculus",
+      "泰勒級數",
+      "賓州大學"
+    ],
+    "verifyText": "Calculus",
+    "ai": {
+      "summary": "以泰勒級數為主軸重新建構微積分，觀點獨特、動畫精美，但課程自己就提醒「這是門很難的課」，適合想挑戰的人。",
+      "difficulty": 4,
+      "targets": [
+        "數學／物理／工程系想挑戰的人",
+        "學過微積分想換個角度理解的人"
+      ],
+      "topics": [
+        "指數函數",
+        "泰勒級數",
+        "極限與漸近",
+        "大 O 記號"
+      ],
+      "style": [
+        "觀點獨特",
+        "動畫精美",
+        "數學推導多"
+      ],
+      "duration": "4 個模組（約 10 小時）"
+    },
+    "yearLabel": "約 2016",
+    "feeNote": "Coursera 自 2025 年 8 月起免費僅能預覽第一單元，完整修讀需付費"
+  },
+  {
+    "id": "ntu-la-su",
+    "subject": "線性代數",
+    "title": "線性代數",
+    "instructor": "蘇柏青",
+    "school": "國立臺灣大學 電機系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/102S207",
+    "fee": "free",
+    "year": 2013,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "線代",
+      "線性代數",
+      "Linear Algebra",
+      "矩陣"
+    ],
+    "verifyText": "蘇柏青",
+    "ai": {
+      "summary": "台大電機系的線代入門，先從熟悉的矩陣與聯立方程式切入，再循序走到向量空間，為翻轉教室設計，很適合自學。",
+      "difficulty": 3,
+      "targets": [
+        "電機／資工／商管科系必修",
+        "需要自學線代的跨領域學生"
+      ],
+      "topics": [
+        "矩陣與向量",
+        "高斯消去法",
+        "生成與線性獨立",
+        "矩陣乘法與可逆性",
+        "行列式與特徵值"
+      ],
+      "style": [
+        "循序漸進",
+        "觀念導向",
+        "翻轉教室設計"
+      ],
+      "duration": "34 講／68 支影片"
+    },
+    "yearLabel": "102 學年度"
+  },
+  {
+    "id": "mit-1806sc",
+    "subject": "線性代數",
+    "title": "Linear Algebra（18.06SC）",
+    "instructor": "Gilbert Strang",
+    "school": "MIT",
+    "platform": "OCW",
+    "platformLabel": "MIT OCW",
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+    "fee": "free",
+    "year": 2011,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "線代",
+      "線性代數",
+      "Linear Algebra",
+      "Strang",
+      "麻省理工"
+    ],
+    "verifyText": "18.06",
+    "ai": {
+      "summary": "傳奇教授 Gilbert Strang 的經典線代，重視幾何意義與應用，附解題影片與摘要筆記，是全世界最多人自學的線代課之一。",
+      "difficulty": 4,
+      "targets": [
+        "理工／經濟／資料科學科系",
+        "準備研究所的人"
+      ],
+      "topics": [
+        "線性方程組與消去法",
+        "四大基本子空間",
+        "正交與最小平方法",
+        "行列式與特徵值",
+        "奇異值分解（SVD）"
+      ],
+      "style": [
+        "經典板書",
+        "重幾何意義",
+        "附解題影片"
+      ],
+      "duration": "完整學期講課＋36 支解題影片"
+    }
+  },
+  {
+    "id": "coursera-imperial-la",
+    "subject": "線性代數",
+    "title": "Mathematics for Machine Learning: Linear Algebra",
+    "instructor": "David Dye 等",
+    "school": "Imperial College London",
+    "platform": "Coursera",
+    "platformLabel": "Coursera",
+    "url": "https://www.coursera.org/learn/linear-algebra-machine-learning",
+    "fee": "paid",
+    "year": 2018,
+    "language": "en",
+    "hasSlides": false,
+    "hasCode": true,
+    "keywords": [
+      "線代",
+      "線性代數",
+      "機器學習",
+      "資料科學"
+    ],
+    "verifyText": "Linear Algebra",
+    "ai": {
+      "summary": "只挑機器學習會用到的線代精華，以直觀方式講解，並搭配 Python 練習，最後用 PageRank 示範實際應用。",
+      "difficulty": 3,
+      "targets": [
+        "想走機器學習的資管／資工學生",
+        "商管跨域資料科學"
+      ],
+      "topics": [
+        "向量運算",
+        "矩陣與線性變換",
+        "基底變換",
+        "特徵值與特徵向量",
+        "PageRank 應用"
+      ],
+      "style": [
+        "應用導向",
+        "直觀講解",
+        "含 Python 練習"
+      ],
+      "duration": "5 個模組"
+    },
+    "yearLabel": "約 2018",
+    "feeNote": "Coursera 自 2025 年 8 月起免費僅能預覽第一單元，完整修讀需付費"
+  },
+  {
+    "id": "ntu-stats-yu",
+    "subject": "統計學",
+    "title": "商管統計資料分析一（Analytics for Business and Management I）",
+    "instructor": "余峻瑜",
+    "school": "國立臺灣大學 工商管理學系",
+    "platform": "Coursera",
+    "platformLabel": "Coursera × 台大",
+    "url": "https://www.coursera.org/learn/analytics-for-business-and-management-1",
+    "fee": "paid",
+    "year": 2025,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": true,
+    "keywords": [
+      "統計",
+      "統計學",
+      "迴歸分析",
+      "R 語言",
+      "商管"
+    ],
+    "verifyText": "余峻瑜",
+    "ai": {
+      "summary": "台大工管系的商管統計，從統計思維與探索式資料分析切入，聚焦線性迴歸的假設、建模與詮釋，並全程用 R 實作。",
+      "difficulty": 3,
+      "targets": [
+        "商管／社科學生",
+        "想用 R 做資料分析的人"
+      ],
+      "topics": [
+        "統計思維與探索式資料分析",
+        "線性迴歸模型的假設",
+        "迴歸模型的建構與選擇",
+        "模型詮釋",
+        "R 語言實作"
+      ],
+      "style": [
+        "應用導向",
+        "程式實作導向",
+        "案例說明"
+      ],
+      "duration": "約 10 小時（系列共三門）"
+    },
+    "yearLabel": "2025 年更新",
+    "feeNote": "Coursera 自 2025 年 8 月起免費僅能預覽第一單元，完整修讀需付費"
+  },
+  {
+    "id": "coursera-stanford-stats",
+    "subject": "統計學",
+    "title": "Introduction to Statistics",
+    "instructor": "Guenther Walther",
+    "school": "Stanford University",
+    "platform": "Coursera",
+    "platformLabel": "Coursera",
+    "url": "https://www.coursera.org/learn/stanford-statistics",
+    "fee": "paid",
+    "year": 2020,
+    "language": "en",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "統計",
+      "統計學",
+      "Statistics",
+      "史丹佛"
+    ],
+    "verifyText": "Statistics",
+    "ai": {
+      "summary": "史丹佛的統計入門，從描述統計一路講到迴歸、假設檢定與重抽樣，涵蓋面廣，是學資料科學前的好地基。",
+      "difficulty": 2,
+      "targets": [
+        "社科／商管／生醫科系",
+        "準備學機器學習的人"
+      ],
+      "topics": [
+        "描述統計",
+        "抽樣與實驗設計",
+        "機率與中央極限定理",
+        "迴歸分析",
+        "信賴區間與假設檢定"
+      ],
+      "style": [
+        "觀念導向",
+        "涵蓋面廣",
+        "案例說明"
+      ],
+      "duration": "12 個模組"
+    },
+    "yearLabel": "約 2020",
+    "feeNote": "Coursera 自 2025 年 8 月起免費僅能預覽第一單元，完整修讀需付費"
+  },
+  {
+    "id": "harvard-stat110",
+    "subject": "統計學",
+    "title": "Statistics 110: Probability",
+    "instructor": "Joe Blitzstein",
+    "school": "Harvard University",
+    "platform": "YouTube",
+    "platformLabel": "YouTube（哈佛官方）",
+    "url": "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo",
+    "fee": "free",
+    "year": 2013,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "機率",
+      "統計",
+      "Probability",
+      "哈佛",
+      "Stat 110"
+    ],
+    "verifyText": "Stat 110",
+    "ai": {
+      "summary": "哈佛最大的大學部課程之一，完整學期錄影，用「故事證明」讓機率變得有趣，但推導和題目都很硬，先修過微積分再來最適合。",
+      "difficulty": 5,
+      "targets": [
+        "數學／統計／資工系高階",
+        "準備研究所或量化金融的人"
+      ],
+      "topics": [
+        "計數與機率公理",
+        "條件機率與貝氏定理",
+        "隨機變數與機率分配",
+        "期望值與動差",
+        "極限定理與馬可夫鏈"
+      ],
+      "style": [
+        "數學推導多",
+        "故事式證明",
+        "題目具挑戰性"
+      ],
+      "duration": "34 講（每講約 50 分鐘）"
+    },
+    "yearLabel": "約 2013"
+  },
+  {
+    "id": "hylee-ml-2021",
+    "subject": "機器學習",
+    "title": "機器學習 Machine Learning 2021",
+    "instructor": "李宏毅",
+    "school": "國立臺灣大學 電機系",
+    "platform": "YouTube",
+    "platformLabel": "YouTube＋課程網站",
+    "url": "https://speech.ee.ntu.edu.tw/~hylee/ml/2021-spring.php",
+    "fee": "free",
+    "year": 2021,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "機器學習",
+      "深度學習",
+      "Machine Learning",
+      "Transformer",
+      "李宏毅"
+    ],
+    "verifyText": "2021",
+    "ai": {
+      "summary": "華語圈最受歡迎的深度學習課，以生動例子講解 CNN、Transformer、GAN，搭配 15 份實作作業，可當第一門 ML 課。",
+      "difficulty": 4,
+      "targets": [
+        "資工／電機系",
+        "會 Python、想入門深度學習的人"
+      ],
+      "topics": [
+        "深度學習基礎與最佳化",
+        "CNN 與 Self-Attention",
+        "Transformer",
+        "GAN 與自監督學習",
+        "強化學習與 Meta Learning"
+      ],
+      "style": [
+        "幽默生動",
+        "程式實作導向",
+        "涵蓋前沿技術"
+      ],
+      "duration": "約 14 個主題／15 份作業"
+    }
+  },
+  {
+    "id": "hylee-genai-ml-2025",
+    "subject": "機器學習",
+    "title": "生成式 AI 時代下的機器學習（2025）",
+    "instructor": "李宏毅",
+    "school": "國立臺灣大學 電機系",
+    "platform": "YouTube",
+    "platformLabel": "YouTube",
+    "url": "https://www.youtube.com/playlist?list=PLJV_el3uVTsNZEFAdQsDeOdzAaHTca2Gi",
+    "fee": "free",
+    "year": 2025,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "機器學習",
+      "生成式 AI",
+      "LLM",
+      "AI Agent",
+      "李宏毅"
+    ],
+    "verifyText": "2025",
+    "ai": {
+      "summary": "李宏毅 2025 年改版課程，重心轉向大型語言模型、推理模型、AI Agent 與 RAG，適合已有基礎、想跟上最新發展的人。",
+      "difficulty": 4,
+      "targets": [
+        "已有 ML 基礎、想跟上 LLM 的學生",
+        "研究生與 AI 從業者"
+      ],
+      "topics": [
+        "大型語言模型原理",
+        "推理模型",
+        "模型評估",
+        "AI Agent",
+        "RAG 檢索增強生成"
+      ],
+      "style": [
+        "前沿導向",
+        "論文解讀多",
+        "幽默生動"
+      ],
+      "duration": "完整學期講座＋實作作業"
+    }
+  },
+  {
+    "id": "coursera-ng-ml",
+    "subject": "機器學習",
+    "title": "Machine Learning Specialization",
+    "instructor": "Andrew Ng",
+    "school": "Stanford Online × DeepLearning.AI",
+    "platform": "Coursera",
+    "platformLabel": "Coursera",
+    "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+    "fee": "paid",
+    "year": 2022,
+    "language": "en",
+    "hasSlides": false,
+    "hasCode": true,
+    "keywords": [
+      "機器學習",
+      "Machine Learning",
+      "吳恩達",
+      "Andrew Ng",
+      "Python"
+    ],
+    "verifyText": "Machine Learning",
+    "ai": {
+      "summary": "吳恩達經典 ML 課的 2022 新版，刻意把數學降到最低，改用 Python 與 Jupyter 實作，是想轉進 AI 領域最友善的起點。",
+      "difficulty": 2,
+      "targets": [
+        "資管／商管／跨域想轉 AI 的人",
+        "只有高中數學程度的初學者"
+      ],
+      "topics": [
+        "線性迴歸與邏輯迴歸",
+        "神經網路（TensorFlow）",
+        "決策樹與集成方法",
+        "分群與異常偵測",
+        "推薦系統與強化學習"
+      ],
+      "style": [
+        "直觀講解",
+        "數學少",
+        "Jupyter 實作"
+      ],
+      "duration": "約 2 個月（每週 10 小時）／3 門課"
+    },
+    "feeNote": "Coursera 自 2025 年 8 月起免費僅能預覽第一單元，完整修讀需付費"
+  },
+  {
+    "id": "coursera-htlin-mlf",
+    "subject": "機器學習",
+    "title": "機器學習基石上（Mathematical Foundations）",
+    "instructor": "林軒田",
+    "school": "國立臺灣大學 資工系",
+    "platform": "Coursera",
+    "platformLabel": "Coursera × 台大",
+    "url": "https://www.coursera.org/learn/ntumlone-mathematicalfoundations",
+    "fee": "paid",
+    "year": 2014,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "機器學習",
+      "Machine Learning",
+      "VC 維度",
+      "林軒田",
+      "理論"
+    ],
+    "verifyText": "林軒田",
+    "ai": {
+      "summary": "回答「機器為什麼能學習」的理論課，從 PLA 一路推到 VC 維度，比吳恩達的課更深入數學，適合想打穩理論基礎的人。",
+      "difficulty": 4,
+      "targets": [
+        "資工／數學／統計科系",
+        "想搞懂 ML 理論的人"
+      ],
+      "topics": [
+        "學習問題的定義",
+        "感知器學習演算法（PLA）",
+        "學習的可行性",
+        "VC 維度",
+        "雜訊與誤差"
+      ],
+      "style": [
+        "理論推導多",
+        "嚴謹",
+        "觀念導向"
+      ],
+      "duration": "約 9 小時／8 單元"
+    },
+    "yearLabel": "約 2014",
+    "feeNote": "Coursera 自 2025 年 8 月起免費僅能預覽第一單元，完整修讀需付費"
+  },
+  {
+    "id": "ntu-econ-lin",
+    "subject": "經濟學原理",
+    "title": "經濟學原理",
+    "instructor": "林明仁",
+    "school": "國立臺灣大學 經濟系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/102S116",
+    "fee": "free",
+    "year": 2013,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "經濟學",
+      "經濟學原理",
+      "經原",
+      "Mankiw",
+      "總體經濟"
+    ],
+    "verifyText": "林明仁",
+    "ai": {
+      "summary": "台大 OCW 點閱超過百萬次的經原，以 Mankiw 課本為主軸，個體與總體一次學完，大量用台灣時事和生活例子說明。",
+      "difficulty": 2,
+      "targets": [
+        "商管／社科大一",
+        "雙主修或輔系經濟的學生"
+      ],
+      "topics": [
+        "經濟學十大原理",
+        "供需與彈性",
+        "市場效率與租稅",
+        "生產成本與市場結構",
+        "總體經濟與成長"
+      ],
+      "style": [
+        "時事舉例",
+        "幽默生動",
+        "教科書架構"
+      ],
+      "duration": "40 講（含個體與總體）"
+    },
+    "yearLabel": "102 學年度"
+  },
+  {
+    "id": "mit-1401-2023",
+    "subject": "經濟學原理",
+    "title": "Principles of Microeconomics（14.01，Fall 2023）",
+    "instructor": "Jonathan Gruber",
+    "school": "MIT",
+    "platform": "OCW",
+    "platformLabel": "MIT OCW",
+    "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2023/",
+    "fee": "free",
+    "year": 2023,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "經濟學",
+      "個體經濟",
+      "Microeconomics",
+      "麻省理工"
+    ],
+    "verifyText": "14.01",
+    "ai": {
+      "summary": "MIT 個體經濟入門的 2023 新版錄影，把經濟學當成「稀少資源下的最佳化」，數學模型與生活例子並重，會一點微積分學起來更順。",
+      "difficulty": 3,
+      "targets": [
+        "經濟／商管科系",
+        "會微積分的理工跨域學生"
+      ],
+      "topics": [
+        "供給與需求",
+        "效用與消費者選擇",
+        "生產與成本",
+        "獨占與寡占",
+        "市場失靈與福利"
+      ],
+      "style": [
+        "數學模型",
+        "真實案例",
+        "觀念導向"
+      ],
+      "duration": "完整學期講課錄影"
+    }
+  },
+  {
+    "id": "nccu-econ-lo",
+    "subject": "經濟學原理",
+    "title": "生活中的經濟學",
+    "instructor": "羅光達",
+    "school": "國立政治大學 財政學系",
+    "platform": "OCW",
+    "platformLabel": "政大 OCW",
+    "url": "https://ctld.video.nccu.edu.tw/dir/documentBrowse/2149?display=20",
+    "fee": "free",
+    "year": null,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "經濟學",
+      "經濟學原理",
+      "生活經濟",
+      "政大",
+      "入門"
+    ],
+    "verifyText": "羅光達",
+    "ai": {
+      "summary": "政大財政系以大學生「平平」的日常故事串起經濟學，從機會成本、供需、彈性講到邊際分析，例子貼近台灣生活，非商管也能輕鬆上手。",
+      "difficulty": 1,
+      "targets": [
+        "非商管科系的通識需求",
+        "第一次接觸經濟學的人"
+      ],
+      "topics": [
+        "機會成本與比較利益",
+        "供給與需求",
+        "彈性",
+        "邊際分析",
+        "市場失靈與政府角色"
+      ],
+      "style": [
+        "生活化例子",
+        "故事式教學",
+        "分段短講"
+      ],
+      "duration": "31 支影片"
+    },
+    "yearLabel": "年份未標示"
+  },
+  {
+    "id": "coursera-uiuc-micro",
+    "subject": "經濟學原理",
+    "title": "Microeconomics Principles",
+    "instructor": "José J. Vázquez-Cognet",
+    "school": "University of Illinois Urbana-Champaign",
+    "platform": "Coursera",
+    "platformLabel": "Coursera",
+    "url": "https://www.coursera.org/learn/microeconomics",
+    "fee": "paid",
+    "year": 2014,
+    "language": "en",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "經濟學",
+      "個體經濟",
+      "Microeconomics",
+      "入門"
+    ],
+    "verifyText": "Microeconomics",
+    "ai": {
+      "summary": "輕鬆的個體經濟入門，強調經濟學是「如何分配稀少資源」，例子生活化，幾個晚上就能建立基本概念。",
+      "difficulty": 1,
+      "targets": [
+        "零基礎",
+        "非商管科系的通識需求"
+      ],
+      "topics": [
+        "經濟學思維",
+        "機會成本",
+        "供給與需求模型",
+        "市場均衡"
+      ],
+      "style": [
+        "生活化例子",
+        "短影片",
+        "觀念導向"
+      ],
+      "duration": "約 9 小時"
+    },
+    "yearLabel": "約 2014",
+    "feeNote": "Coursera 自 2025 年 8 月起免費僅能預覽第一單元，完整修讀需付費"
+  },
+  {
+    "id": "ntu-acct-chen",
+    "subject": "會計學",
+    "title": "初級會計學一：會計循環與收入認列",
+    "instructor": "陳坤志",
+    "school": "國立臺灣大學 會計學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/mooc0066",
+    "fee": "free",
+    "year": 2025,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "會計",
+      "會計學",
+      "初會",
+      "財務會計",
+      "IFRS"
+    ],
+    "verifyText": "陳坤志",
+    "ai": {
+      "summary": "台大會計系 2025 年新錄製的初會入門，從「會計之所以為會計」講到記錄程序、調整與收入認列，系列共三門，可在台大 OCW 免費觀看。",
+      "difficulty": 2,
+      "targets": [
+        "商管學院大一",
+        "準備會計師或想補會計基礎的人"
+      ],
+      "topics": [
+        "會計的基本觀念",
+        "記錄程序（分錄與過帳）",
+        "帳戶之調整",
+        "買賣業的會計循環",
+        "收入認列與內部控制"
+      ],
+      "style": [
+        "循序漸進",
+        "觀念導向",
+        "例題演練"
+      ],
+      "duration": "7 講（系列共三門）"
+    },
+    "feeNote": "台大 OCW 免費觀看；Coursera 版提供作業與付費證書"
+  },
+  {
+    "id": "ntu-fsa-chen",
+    "subject": "會計學",
+    "title": "財務報告分析",
+    "instructor": "陳明賢",
+    "school": "國立臺灣大學 財務金融學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/113S103",
+    "fee": "free",
+    "year": 2024,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "會計",
+      "財報分析",
+      "財務報表",
+      "盈餘管理",
+      "企業評價"
+    ],
+    "verifyText": "陳明賢",
+    "ai": {
+      "summary": "學完初會後的進階課，教你用財報看懂企業：從競爭策略、盈餘管理（以 Enron 為例）到信用決策與企業評價，案例豐富。",
+      "difficulty": 4,
+      "targets": [
+        "已修過初級會計的商管學生",
+        "對投資與企業評價有興趣的人"
+      ],
+      "topics": [
+        "財務報表的基本分析",
+        "財務績效與競爭策略",
+        "盈餘管理與盈餘品質",
+        "信用決策與破產預測",
+        "企業評價方法"
+      ],
+      "style": [
+        "案例分析",
+        "實務導向",
+        "長篇講授"
+      ],
+      "duration": "10 講"
+    },
+    "yearLabel": "113 學年度"
+  },
+  {
+    "id": "coursera-wharton-acct",
+    "subject": "會計學",
+    "title": "Introduction to Financial Accounting",
+    "instructor": "Brian J. Bushee",
+    "school": "University of Pennsylvania（Wharton）",
+    "platform": "Coursera",
+    "platformLabel": "Coursera",
+    "url": "https://www.coursera.org/learn/wharton-accounting",
+    "fee": "paid",
+    "year": 2014,
+    "language": "en",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "會計",
+      "會計學",
+      "財務會計",
+      "Financial Accounting",
+      "華頓"
+    ],
+    "verifyText": "Bushee",
+    "ai": {
+      "summary": "華頓商學院的財會入門，修課人數超過 40 萬，用一家新創公司的案例從第一筆分錄做到完整財報，講解清楚又幽默。",
+      "difficulty": 2,
+      "targets": [
+        "零基礎的商管／跨域學生",
+        "想讀懂財報的人"
+      ],
+      "topics": [
+        "會計恆等式與分錄",
+        "應計基礎與調整",
+        "現金流量表",
+        "財務報表分析"
+      ],
+      "style": [
+        "案例貫穿全程",
+        "幽默生動",
+        "例題演練"
+      ],
+      "duration": "4 個模組"
+    },
+    "yearLabel": "約 2014",
+    "feeNote": "Coursera 自 2025 年 8 月起免費僅能預覽第一單元，完整修讀需付費"
+  },
+  {
+    "id": "ntu-crim-special-wang",
+    "subject": "刑法分則",
+    "title": "刑法分則",
+    "instructor": "王皇玉",
+    "school": "國立臺灣大學 法律學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/113S201",
+    "fee": "free",
+    "year": 2024,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "刑法",
+      "刑分",
+      "刑法分則",
+      "法律",
+      "國考"
+    ],
+    "verifyText": "王皇玉",
+    "ai": {
+      "summary": "台大法律系的刑法分則，依個人專屬法益、財產法益、超個人法益的順序講解各罪，搭配實務爭議與立法政策討論，附完整講義。",
+      "difficulty": 4,
+      "targets": [
+        "法律系學生",
+        "準備司法官／律師考試的人"
+      ],
+      "topics": [
+        "殺人罪與傷害罪",
+        "妨害自由罪",
+        "妨害名譽及秘密罪",
+        "妨害性自主罪",
+        "財產犯罪"
+      ],
+      "style": [
+        "實務案例",
+        "條文解析",
+        "附講義"
+      ],
+      "duration": "16 講（每講約 2 小時）"
+    },
+    "yearLabel": "113 學年度"
+  },
+  {
+    "id": "ntu-crim-general-wang",
+    "subject": "刑法分則",
+    "title": "刑法總則（修刑法分則前的先修課）",
+    "instructor": "王皇玉",
+    "school": "國立臺灣大學 法律學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/109S102",
+    "fee": "free",
+    "year": 2020,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "刑法",
+      "刑總",
+      "刑法總則",
+      "法律",
+      "國考"
+    ],
+    "verifyText": "王皇玉",
+    "ai": {
+      "summary": "刑法分則的先修課。每一章先用案例引導，再解釋條文與抽象概念，並評析代表性判決，讓抽象的刑總比較容易進入。",
+      "difficulty": 3,
+      "targets": [
+        "法律系大一",
+        "準備修刑法分則的人"
+      ],
+      "topics": [
+        "刑法基本原則",
+        "構成要件與因果關係",
+        "違法性與阻卻違法",
+        "罪責",
+        "正犯與共犯、未遂犯"
+      ],
+      "style": [
+        "案例引導",
+        "判決評析",
+        "附講義"
+      ],
+      "duration": "16 講"
+    },
+    "yearLabel": "109 學年度"
+  },
+  {
+    "id": "ntu-chem-2021",
+    "subject": "普通化學",
+    "title": "普通化學（2021）",
+    "instructor": "臺大化學系",
+    "school": "國立臺灣大學 化學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/110S106",
+    "fee": "free",
+    "year": 2021,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "普化",
+      "普通化學",
+      "化學",
+      "General Chemistry"
+    ],
+    "verifyText": "普通化學",
+    "ai": {
+      "summary": "完整兩學期的大一普化，高中內容快速帶過，重點放在能量（E、H、S、G）、電化學、動力學與分子軌域，講得很細。",
+      "difficulty": 3,
+      "targets": [
+        "理工／生醫／農學院大一",
+        "需要扎實化學基礎的人"
+      ],
+      "topics": [
+        "原子、分子與離子",
+        "化學計量與反應",
+        "氣體與化學平衡",
+        "酸鹼與溶液平衡",
+        "熱力學與自由能"
+      ],
+      "style": [
+        "觀念導向",
+        "系統性講授",
+        "進度細緻"
+      ],
+      "duration": "兩學期、數十講"
+    },
+    "yearLabel": "110 學年度"
+  },
+  {
+    "id": "ntu-chem-basic",
+    "subject": "普通化學",
+    "title": "基礎普通化學",
+    "instructor": "臺大化學系",
+    "school": "國立臺灣大學 化學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/102S208",
+    "fee": "free",
+    "year": 2013,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "普化",
+      "普通化學",
+      "化學",
+      "生物",
+      "農學"
+    ],
+    "verifyText": "基礎普通化學",
+    "ai": {
+      "summary": "原為園藝系與生機系開設、相當於 4 學分普化的版本，比化學系版精簡，並加入酵素等生物相關例子，適合非化學本科系。",
+      "difficulty": 2,
+      "targets": [
+        "生科／農學／醫護等非化學本科系",
+        "需要一學期普化的人"
+      ],
+      "topics": [
+        "有效數字與命名",
+        "計量與反應型態",
+        "熱力學與自由能",
+        "電化學",
+        "動力學與原子結構"
+      ],
+      "style": [
+        "精簡版",
+        "生物相關例子",
+        "觀念導向"
+      ],
+      "duration": "一學期課程"
+    },
+    "yearLabel": "102 學年度"
+  },
+  {
+    "id": "mit-5111sc",
+    "subject": "普通化學",
+    "title": "Principles of Chemical Science（5.111SC）",
+    "instructor": "Catherine Drennan、Elizabeth Vogel Taylor",
+    "school": "MIT",
+    "platform": "OCW",
+    "platformLabel": "MIT OCW",
+    "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+    "fee": "free",
+    "year": 2014,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "普化",
+      "化學",
+      "Chemistry",
+      "麻省理工"
+    ],
+    "verifyText": "5.111",
+    "ai": {
+      "summary": "MIT 大一化學的自學版，從原子結構、化學鍵講到熱力學、動力學與過渡金屬，每個主題都連結到生物與能源應用。",
+      "difficulty": 3,
+      "targets": [
+        "理工／生醫科系",
+        "想用英文學普化的人"
+      ],
+      "topics": [
+        "原子結構與週期性",
+        "化學鍵與分子結構",
+        "熱力學與化學平衡",
+        "酸鹼與氧化還原",
+        "動力學與過渡金屬"
+      ],
+      "style": [
+        "應用導向",
+        "附習題影片",
+        "正統大學講授"
+      ],
+      "duration": "完整學期講課＋習題影片"
+    }
+  },
+  {
+    "id": "ntu-phys-chang",
+    "subject": "普通物理",
+    "title": "普通物理學",
+    "instructor": "張寶棣",
+    "school": "國立臺灣大學 物理系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/103S114",
+    "fee": "free",
+    "year": 2014,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "普物",
+      "普通物理",
+      "物理",
+      "力學",
+      "Halliday"
+    ],
+    "verifyText": "張寶棣",
+    "ai": {
+      "summary": "以 Halliday 課本為主的台大普物，從運動學、牛頓力學、轉動一路講到波動、相對論與熱力學，分段細緻、適合跟著課本自學。",
+      "difficulty": 3,
+      "targets": [
+        "理工科系大一",
+        "需要補普物的轉系生"
+      ],
+      "topics": [
+        "運動學與牛頓定律",
+        "功與能量守恆",
+        "動量與碰撞",
+        "轉動與角動量",
+        "波動、相對論與熱力學"
+      ],
+      "style": [
+        "教科書架構",
+        "分段細緻",
+        "觀念導向"
+      ],
+      "duration": "數十講（每章分多段）"
+    },
+    "yearLabel": "103 學年度"
+  },
+  {
+    "id": "nthu-phys-lin",
+    "subject": "普通物理",
+    "title": "普通物理一",
+    "instructor": "林秀豪",
+    "school": "國立清華大學 物理系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/96",
+    "fee": "free",
+    "year": 2013,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "普物",
+      "普通物理",
+      "物理",
+      "清大"
+    ],
+    "verifyText": "林秀豪",
+    "ai": {
+      "summary": "兩度獲全球開放式課程傑出獎的普物，林秀豪老師一學期只聚焦少數關鍵問題深入探究，不趕課本進度，強調建構知識與解決問題。",
+      "difficulty": 3,
+      "targets": [
+        "理工科系大一",
+        "想真正理解物理而非背公式的人"
+      ],
+      "topics": [
+        "什麼是時間？",
+        "勞倫茲轉換",
+        "如何描述動力系統",
+        "牛頓第二定律",
+        "其他關鍵物理問題（一學期約十題）"
+      ],
+      "style": [
+        "問題導向",
+        "深度探究",
+        "附手寫筆記"
+      ],
+      "duration": "30 講"
+    },
+    "yearLabel": "102 學年度"
+  },
+  {
+    "id": "nycu-phys-chien",
+    "subject": "普通物理",
+    "title": "物理（一）",
+    "instructor": "簡紋濱",
+    "school": "國立陽明交通大學 電子物理學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/course_detail-v.php?bgid=1&gid=1&nid=533",
+    "fee": "free",
+    "year": 2016,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "普物",
+      "普通物理",
+      "物理",
+      "交大",
+      "力學"
+    ],
+    "verifyText": "簡紋濱",
+    "ai": {
+      "summary": "嚴謹完整的大一普物上學期，特別強調用微分、積分與向量微積分建立物理模型，並在基礎課程中帶入半導體與量子的概念。",
+      "difficulty": 4,
+      "targets": [
+        "電機／電子／物理科系",
+        "數學底子好、想學得更深的人"
+      ],
+      "topics": [
+        "物理所需的數學工具",
+        "牛頓力學與圓周運動",
+        "能量與動量守恆",
+        "轉動與角動量",
+        "流體、振動、波動與熱力學"
+      ],
+      "style": [
+        "數學推導多",
+        "嚴謹",
+        "系統性講授"
+      ],
+      "duration": "一學期完整課程"
+    },
+    "yearLabel": "105 學年度"
+  },
+  {
+    "id": "mit-801sc",
+    "subject": "普通物理",
+    "title": "Classical Mechanics（8.01SC）",
+    "instructor": "Deepto Chakrabarty 等",
+    "school": "MIT",
+    "platform": "OCW",
+    "platformLabel": "MIT OCW",
+    "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+    "fee": "free",
+    "year": 2016,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "普物",
+      "物理",
+      "力學",
+      "Classical Mechanics",
+      "麻省理工"
+    ],
+    "verifyText": "8.01",
+    "ai": {
+      "summary": "MIT 物理第一門課的自學版，以短講影片＋例題影片＋習題詳解組成，涵蓋完整的古典力學，很適合按進度自學。",
+      "difficulty": 3,
+      "targets": [
+        "理工科系大一",
+        "想用英文學普物的人"
+      ],
+      "topics": [
+        "運動學",
+        "牛頓定律",
+        "功與能量",
+        "動量與碰撞",
+        "轉動與角動量"
+      ],
+      "style": [
+        "短講分段",
+        "附例題影片",
+        "習題附詳解"
+      ],
+      "duration": "完整學期（自學版）"
+    }
+  },
+  {
+    "id": "nycu-elec-chen",
+    "subject": "電子學",
+    "title": "電子學（一）（二）",
+    "instructor": "陳振芳",
+    "school": "國立陽明交通大學 電子物理學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/course_detail-v.php?bgid=1&gid=1&nid=384",
+    "fee": "free",
+    "year": 2008,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "電子學",
+      "電子",
+      "Sedra",
+      "MOSFET",
+      "BJT"
+    ],
+    "verifyText": "陳振芳",
+    "ai": {
+      "summary": "以 Sedra/Smith 經典課本授課的大二電子學，從運算放大器、二極體一路講到 MOSFET、BJT 與單級放大器，是交大最早上線的 OCW 之一。",
+      "difficulty": 4,
+      "targets": [
+        "電機／電子／電物系大二",
+        "準備研究所考試的人"
+      ],
+      "topics": [
+        "運算放大器",
+        "二極體",
+        "MOS 場效電晶體（MOSFET）",
+        "雙極接面電晶體（BJT）",
+        "單級積體電路放大器"
+      ],
+      "style": [
+        "教科書架構",
+        "板書推導",
+        "系統性講授"
+      ],
+      "duration": "兩學期課程"
+    }
+  },
+  {
+    "id": "mit-6002",
+    "subject": "電子學",
+    "title": "Circuits and Electronics（6.002）",
+    "instructor": "Anant Agarwal",
+    "school": "MIT",
+    "platform": "OCW",
+    "platformLabel": "MIT OCW",
+    "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+    "fee": "free",
+    "year": 2007,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "電子學",
+      "電路",
+      "Circuits",
+      "麻省理工",
+      "edX"
+    ],
+    "verifyText": "6.002",
+    "ai": {
+      "summary": "edX 創辦人 Anant Agarwal 主講的 MIT 電路與電子學，從集總電路抽象、KVL/KCL 到 MOSFET 放大器與數位閘，觀念銜接很清楚。",
+      "difficulty": 3,
+      "targets": [
+        "電機／資工系大一大二",
+        "想先打好電路基礎的人"
+      ],
+      "topics": [
+        "集總電路抽象與 KVL／KCL",
+        "節點分析與戴維寧定理",
+        "數位抽象與邏輯閘",
+        "MOSFET 開關與放大器",
+        "電容、電感與暫態響應"
+      ],
+      "style": [
+        "觀念導向",
+        "實驗示範",
+        "正統大學講授"
+      ],
+      "duration": "完整學期講課錄影"
+    }
+  },
+  {
+    "id": "nthu-os-chou",
+    "subject": "作業系統",
+    "title": "作業系統",
+    "instructor": "周志遠",
+    "school": "國立清華大學 資訊工程學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/141",
+    "fee": "free",
+    "year": 2016,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "作業系統",
+      "OS",
+      "Operating Systems",
+      "恐龍書",
+      "NachOS"
+    ],
+    "verifyText": "周志遠",
+    "ai": {
+      "summary": "清大 OCW 多年點閱冠軍的作業系統，講解清楚、投影片精美，配合恐龍書與 NachOS 實作作業，是台灣學生最常推薦的 OS 課。",
+      "difficulty": 4,
+      "targets": [
+        "資工系大三",
+        "準備資工研究所考試的人"
+      ],
+      "topics": [
+        "作業系統結構",
+        "行程與執行緒",
+        "CPU 排程與同步",
+        "記憶體與虛擬記憶體管理",
+        "檔案系統"
+      ],
+      "style": [
+        "投影片精美",
+        "觀念導向",
+        "附實作作業"
+      ],
+      "duration": "26 講"
+    },
+    "yearLabel": "105 學年度"
+  },
+  {
+    "id": "nthu-os-pchou",
+    "subject": "作業系統",
+    "title": "作業系統（全英文授課）",
+    "instructor": "周百祥",
+    "school": "國立清華大學 資訊工程學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/312",
+    "fee": "free",
+    "year": 2022,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "作業系統",
+      "OS",
+      "Operating Systems",
+      "EMI",
+      "英文授課"
+    ],
+    "verifyText": "周百祥",
+    "ai": {
+      "summary": "清大電資院的 EMI 全英文 OS 課，同樣以恐龍書為教材，YouTube 版附英文字幕，適合想同時練英文聽力的資工學生。",
+      "difficulty": 4,
+      "targets": [
+        "資工系大三",
+        "想用英文學專業科目的人"
+      ],
+      "topics": [
+        "作業系統概論",
+        "行程與執行緒",
+        "同步與死結",
+        "記憶體管理",
+        "儲存與檔案系統"
+      ],
+      "style": [
+        "全英文授課",
+        "附英文字幕",
+        "觀念導向"
+      ],
+      "duration": "一學期（每週 3 小時）"
+    },
+    "yearLabel": "111 學年度"
+  },
+  {
+    "id": "nju-os-jyy",
+    "subject": "作業系統",
+    "title": "操作系统：设计与实现",
+    "instructor": "蔣炎岩",
+    "school": "南京大學 計算機系",
+    "platform": "bilibili",
+    "platformLabel": "bilibili（老師官方頻道）",
+    "url": "https://space.bilibili.com/202224425",
+    "fee": "free",
+    "year": 2022,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "作業系統",
+      "OS",
+      "操作系统",
+      "南京大學",
+      "xv6",
+      "Linux"
+    ],
+    "verifyText": "蒋炎岩",
+    "ai": {
+      "summary": "中國大陸口碑極高的 OS 課，老師常直接在命令列寫程式示範，Hacker 風格濃厚，搭配高難度實驗。影片為簡體中文，由老師本人上傳。",
+      "difficulty": 5,
+      "targets": [
+        "C 語言基礎扎實的資工生",
+        "想深入系統程式的人"
+      ],
+      "topics": [
+        "並行程式與互斥",
+        "行程與虛擬記憶體",
+        "連結與載入",
+        "處理器排程",
+        "持久化與檔案系統"
+      ],
+      "style": [
+        "Hacker 風格",
+        "現場寫程式",
+        "實驗難度高"
+      ],
+      "duration": "完整學期（頻道含多個年度版本）"
+    },
+    "yearLabel": "2022 起逐年更新"
+  }
+]
