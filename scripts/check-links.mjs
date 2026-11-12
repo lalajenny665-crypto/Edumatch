@@ -18,8 +18,11 @@ const NOT_FOUND_PATTERNS = [
   '课程不存在',
 ]
 
-// 這些網站會擋自動化程式，檢查失敗不代表連結壞掉，需要手動點開確認
-const MANUAL_CHECK_HOSTS = ['bilibili.com']
+// 這些網站會擋自動化程式，或內容要等網頁程式載入後才出現，需要手動點開確認
+const MANUAL_CHECK_HOSTS = ['bilibili.com', 'ctld.video.nccu.edu.tw']
+
+// 這些狀態碼通常代表「網站擋掉自動程式」，用瀏覽器打開多半是正常的
+const BLOCKED_STATUS = [401, 403, 429]
 
 const TIMEOUT_MS = 20000
 const CONCURRENCY = 5
@@ -39,6 +42,9 @@ async function check(course) {
         'Accept-Language': 'zh-TW,zh;q=0.9,en;q=0.8',
       },
     })
+    if (BLOCKED_STATUS.includes(res.status)) {
+      return { course, level: 'MANUAL', note: `HTTP ${res.status}：網站阻擋自動檢查，請手動點開確認` }
+    }
     if (!res.ok) return { course, level: 'FAIL', note: `HTTP ${res.status}` }
 
     const html = (await res.text()).toLowerCase()

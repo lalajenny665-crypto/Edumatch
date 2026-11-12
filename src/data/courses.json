@@ -275,11 +275,11 @@
     "school": "國立陽明交通大學 應用數學系",
     "platform": "OCW",
     "platformLabel": "陽明交大 OCW",
-    "url": "https://ocw.nycu.edu.tw/course_detail-v.php?bgid=1&gid=1&nid=9",
+    "url": "https://ocw.nycu.edu.tw/?course_page=all-course/college-of-science/am/%e5%be%ae%e7%a9%8d%e5%88%86%e4%b8%80-calculus-i-103%e5%ad%b8%e5%b9%b4%e5%ba%a6-%e6%87%89%e7%94%a8%e6%95%b8%e5%ad%b8%e7%b3%bb-%e8%8e%8a%e9%87%8d%e8%80%81%e5%b8%ab",
     "fee": "free",
-    "year": 2007,
+    "year": 2014,
     "language": "zh",
-    "hasSlides": false,
+    "hasSlides": true,
     "hasCode": false,
     "keywords": [
       "微積分",
@@ -307,8 +307,9 @@
         "步驟清楚",
         "題目演練多"
       ],
-      "duration": "一學期課程"
-    }
+      "duration": "一學期課程（另有微積分二）"
+    },
+    "yearLabel": "103 學年度"
   },
   {
     "id": "mit-1801sc",
@@ -1476,9 +1477,9 @@
     "school": "國立陽明交通大學 電子物理學系",
     "platform": "OCW",
     "platformLabel": "陽明交大 OCW",
-    "url": "https://ocw.nycu.edu.tw/course_detail-v.php?bgid=1&gid=1&nid=533",
+    "url": "https://ocw.nycu.edu.tw/?course_page=all-course/college-of-science/ep/%E7%89%A9%E7%90%86%E4%B8%80-physics-i-107%E5%AD%B8%E5%B9%B4%E5%BA%A6-%E9%9B%BB%E5%AD%90%E7%89%A9%E7%90%86%E7%B3%BB-%E7%B0%A1%E7%B4%8B%E6%BF%B1%E8%80%81%E5%B8%AB",
     "fee": "free",
-    "year": 2016,
+    "year": 2018,
     "language": "zh",
     "hasSlides": true,
     "hasCode": false,
@@ -1511,7 +1512,7 @@
       ],
       "duration": "一學期完整課程"
     },
-    "yearLabel": "105 學年度"
+    "yearLabel": "107 學年度"
   },
   {
     "id": "mit-801sc",
@@ -1560,14 +1561,14 @@
   {
     "id": "nycu-elec-chen",
     "subject": "電子學",
-    "title": "電子學（一）（二）",
+    "title": "電子學（一）",
     "instructor": "陳振芳",
     "school": "國立陽明交通大學 電子物理學系",
     "platform": "OCW",
     "platformLabel": "陽明交大 OCW",
-    "url": "https://ocw.nycu.edu.tw/course_detail-v.php?bgid=1&gid=1&nid=384",
+    "url": "https://ocw.nycu.edu.tw/?course_page=all-course/college-of-science/ep/electronics-i-112",
     "fee": "free",
-    "year": 2008,
+    "year": 2023,
     "language": "zh",
     "hasSlides": true,
     "hasCode": false,
@@ -1575,31 +1576,32 @@
       "電子學",
       "電子",
       "Sedra",
-      "MOSFET",
-      "BJT"
+      "運算放大器",
+      "二極體"
     ],
     "verifyText": "陳振芳",
     "ai": {
-      "summary": "以 Sedra/Smith 經典課本授課的大二電子學，從運算放大器、二極體一路講到 MOSFET、BJT 與單級放大器，是交大最早上線的 OCW 之一。",
+      "summary": "陳振芳老師 112 學年度的新錄電子學，以 Sedra/Smith 課本為主，從電子學基本觀念、運算放大器講到半導體與二極體，同一系列還有電子學（二）～（四）可以接著修。",
       "difficulty": 4,
       "targets": [
         "電機／電子／電物系大二",
         "準備研究所考試的人"
       ],
       "topics": [
+        "電子學與訊號概論",
+        "放大器模型",
         "運算放大器",
-        "二極體",
-        "MOS 場效電晶體（MOSFET）",
-        "雙極接面電晶體（BJT）",
-        "單級積體電路放大器"
+        "半導體基礎與 PN 接面",
+        "二極體與其應用"
       ],
       "style": [
         "教科書架構",
         "板書推導",
         "系統性講授"
       ],
-      "duration": "兩學期課程"
-    }
+      "duration": "一學期（系列共四門）"
+    },
+    "yearLabel": "112 學年度"
   },
   {
     "id": "mit-6002",
