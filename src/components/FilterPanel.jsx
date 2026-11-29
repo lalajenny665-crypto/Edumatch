@@ -1,87 +1,134 @@
-import { FEE_OPTIONS, LANGUAGE_OPTIONS, YEAR_OPTIONS } from '../lib/filterCourses'
+import { DEFAULT_FILTERS, FEE_OPTIONS, LANGUAGE_OPTIONS, YEAR_OPTIONS, filterCourses } from '../lib/filterCourses'
 
-function FilterGroup({ title, children }) {
+// 側欄的一列：左邊小方塊＋文字，右邊數量；選取時整列變成灰底粗體
+const ROW =
+  'flex w-full cursor-pointer items-center justify-between gap-3 rounded-[12px] px-3 py-2 text-[15px] text-body transition hover:bg-chip/60'
+const ROW_ACTIVE = 'bg-chip font-semibold text-ink hover:bg-chip'
+
+function Count({ n }) {
+  return <span className="text-xs tabular-nums text-muted">{n}</span>
+}
+
+function Section({ title, children }) {
   return (
-    <fieldset className="border-b border-line pb-5 last:border-b-0 last:pb-0">
-      <legend className="mb-3 text-sm font-semibold text-ink">{title}</legend>
-      {children}
+    <fieldset className="mt-8 first:mt-0">
+      <legend className="text-eyebrow mb-2 px-3">{title}</legend>
+      <div className="flex flex-col gap-0.5">{children}</div>
     </fieldset>
   )
 }
 
-function RadioList({ name, options, value, onChange }) {
+function OptionRow({ type, name, checked, onChange, label, count }) {
   return (
-    <div className="flex flex-col gap-2">
-      {options.map((opt) => (
-        <label key={opt.value} className="flex cursor-pointer items-center gap-2 text-sm text-ink">
-          <input
-            type="radio"
-            name={name}
-            value={opt.value}
-            checked={value === opt.value}
-            onChange={() => onChange(opt.value)}
-            className="size-4 accent-brand"
-          />
-          {opt.label}
-        </label>
-      ))}
-    </div>
+    <label
+      className={`${ROW} has-focus-visible:ring-2 has-focus-visible:ring-ink/20 ${checked ? ROW_ACTIVE : ''}`}
+    >
+      <span className="flex items-center gap-3">
+        <input type={type} name={name} checked={checked} onChange={onChange} className="peer sr-only" />
+        <span
+          className={`grid size-3.5 place-items-center transition ${
+            type === 'radio' ? 'rounded-full' : 'rounded-[4px]'
+          } ${checked ? 'bg-ink' : 'bg-chip ring-1 ring-line'}`}
+          aria-hidden="true"
+        >
+          {checked && <span className={`size-1.5 bg-brand ${type === 'radio' ? 'rounded-full' : 'rounded-[1px]'}`} />}
+        </span>
+        {label}
+      </span>
+      {count != null && <Count n={count} />}
+    </label>
   )
 }
 
-export default function FilterPanel({ filters, onChange, onReset, canReset }) {
-  const set = (key) => (value) => onChange({ ...filters, [key]: value })
+export default function FilterPanel({ courses, subjects, filters, onChange, onReset, canReset }) {
+  const set = (key, value) => onChange({ ...filters, [key]: value })
+  // 每個選項旁的數字：只套用該選項時會有幾門課（跟目前其他篩選無關，數字固定不跳動）
+  const countFor = (key, value) => filterCourses(courses, { ...DEFAULT_FILTERS, [key]: value }).length
+
+  const radioSection = (title, key, options) => (
+    <Section title={title}>
+      {options.map((opt) => (
+        <OptionRow
+          key={opt.value}
+          type="radio"
+          name={key}
+          checked={filters[key] === opt.value}
+          onChange={() => set(key, opt.value)}
+          label={opt.label}
+          count={countFor(key, opt.value)}
+        />
+      ))}
+    </Section>
+  )
 
   return (
-    <aside className="h-fit rounded-2xl border border-line bg-surface p-5 shadow-sm lg:sticky lg:top-6">
-      <div className="mb-5 flex items-center justify-between">
-        <h2 className="text-base font-bold">篩選條件</h2>
+    <aside className="border-line p-5 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:border-r">
+      {/* 瀏覽：全部課程＋科目清單（點選＝搜尋該科目） */}
+      <Section title="瀏覽">
         <button
           type="button"
-          onClick={onReset}
-          disabled={!canReset}
-          className="text-sm text-brand transition hover:underline disabled:cursor-default disabled:text-muted/50 disabled:no-underline"
+          onClick={() => set('query', '')}
+          aria-pressed={filters.query === ''}
+          className={`${ROW} ${filters.query === '' ? ROW_ACTIVE : ''}`}
         >
-          清除全部
+          <span>全部課程</span>
+          <Count n={courses.length} />
         </button>
-      </div>
+      </Section>
 
-      <div className="flex flex-col gap-5">
-        <FilterGroup title="💰 費用">
-          <RadioList name="fee" options={FEE_OPTIONS} value={filters.fee} onChange={set('fee')} />
-        </FilterGroup>
+      <Section title="科目">
+        {subjects.map(({ name, icon, count }) => {
+          const active = filters.query === name
+          return (
+            <button
+              key={name}
+              type="button"
+              onClick={() => set('query', active ? '' : name)}
+              aria-pressed={active}
+              className={`${ROW} ${active ? ROW_ACTIVE : ''}`}
+            >
+              <span className="flex items-center gap-3">
+                <span className="w-4 text-center text-sm" aria-hidden="true">
+                  {icon}
+                </span>
+                {name}
+              </span>
+              <Count n={count} />
+            </button>
+          )
+        })}
+      </Section>
 
-        <FilterGroup title="📅 年份">
-          <RadioList name="year" options={YEAR_OPTIONS} value={filters.year} onChange={set('year')} />
-        </FilterGroup>
+      {radioSection('費用', 'fee', FEE_OPTIONS)}
+      {radioSection('年份', 'year', YEAR_OPTIONS)}
 
-        <FilterGroup title="📎 附屬資源">
-          <div className="flex flex-col gap-2">
-            <label className="flex cursor-pointer items-center gap-2 text-sm text-ink">
-              <input
-                type="checkbox"
-                checked={filters.slides}
-                onChange={(e) => set('slides')(e.target.checked)}
-                className="size-4 accent-brand"
-              />
-              包含書面講義 / PPT 簡報
-            </label>
-            <label className="flex cursor-pointer items-center gap-2 text-sm text-ink">
-              <input
-                type="checkbox"
-                checked={filters.code}
-                onChange={(e) => set('code')(e.target.checked)}
-                className="size-4 accent-brand"
-              />
-              包含程式碼範例 / 實作作業
-            </label>
-          </div>
-        </FilterGroup>
+      <Section title="附屬資源">
+        <OptionRow
+          type="checkbox"
+          checked={filters.slides}
+          onChange={(e) => set('slides', e.target.checked)}
+          label="書面講義 / PPT"
+          count={countFor('slides', true)}
+        />
+        <OptionRow
+          type="checkbox"
+          checked={filters.code}
+          onChange={(e) => set('code', e.target.checked)}
+          label="程式碼 / 實作作業"
+          count={countFor('code', true)}
+        />
+      </Section>
 
-        <FilterGroup title="🗣️ 授課語言">
-          <RadioList name="language" options={LANGUAGE_OPTIONS} value={filters.language} onChange={set('language')} />
-        </FilterGroup>
-      </div>
+      {radioSection('授課語言', 'language', LANGUAGE_OPTIONS)}
+
+      <button
+        type="button"
+        onClick={onReset}
+        disabled={!canReset}
+        className="mt-8 w-full rounded-[12px] border border-line px-3 py-2.5 text-sm font-medium text-ink transition hover:bg-chip disabled:cursor-default disabled:text-muted/60 disabled:hover:bg-transparent"
+      >
+        清除全部篩選
+      </button>
     </aside>
   )
 }

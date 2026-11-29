@@ -1,12 +1,22 @@
-export default function SearchBar({ value, onChange, subjects }) {
+function SearchIcon() {
+  return (
+    <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <circle cx="11" cy="11" r="7" />
+      <path d="m20 20-3.5-3.5" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+// 主搜尋框：大尺寸、柔和陰影，是工作區的視覺焦點
+export default function SearchBar({ value, onChange }) {
   return (
     <div>
       <label htmlFor="course-search" className="sr-only">
         搜尋課程
       </label>
       <div className="relative">
-        <span className="pointer-events-none absolute inset-y-0 left-4 flex items-center text-muted" aria-hidden="true">
-          🔍
+        <span className="pointer-events-none absolute inset-y-0 left-6 flex items-center text-ink" aria-hidden="true">
+          <SearchIcon />
         </span>
         <input
           id="course-search"
@@ -14,26 +24,17 @@ export default function SearchBar({ value, onChange, subjects }) {
           value={value}
           onChange={(e) => onChange(e.target.value)}
           placeholder="搜尋課程名稱、老師或關鍵字，例如：作業系統、會計、李宏毅"
-          className="w-full rounded-2xl border border-line bg-surface py-4 pl-12 pr-4 text-base shadow-sm outline-none transition placeholder:text-muted/70 focus:border-brand focus:ring-4 focus:ring-brand/15"
+          className="h-[68px] w-full rounded-[22px] border border-line bg-white pl-[60px] pr-28 text-lg text-ink shadow-[0_10px_40px_-16px_rgba(27,27,24,0.18)] outline-none transition placeholder:text-muted focus:border-ink/25 focus:shadow-[0_14px_44px_-14px_rgba(27,27,24,0.26)] [&::-webkit-search-cancel-button]:hidden"
         />
-      </div>
-      <div className="mt-3 flex flex-wrap items-center gap-2 text-sm">
-        <span className="text-muted">依科目找：</span>
-        {subjects.map((word) => (
+        {value && (
           <button
-            key={word}
             type="button"
-            onClick={() => onChange(value === word ? '' : word)}
-            aria-pressed={value === word}
-            className={`rounded-full border px-3 py-1 transition ${
-              value === word
-                ? 'border-brand bg-brand text-white'
-                : 'border-line bg-surface text-ink hover:border-brand hover:text-brand'
-            }`}
+            onClick={() => onChange('')}
+            className="absolute right-4 top-1/2 -translate-y-1/2 rounded-[12px] bg-chip px-3 py-1.5 text-sm font-medium text-body transition hover:bg-line hover:text-ink"
           >
-            {word}
+            清除
           </button>
-        ))}
+        )}
       </div>
     </div>
   )

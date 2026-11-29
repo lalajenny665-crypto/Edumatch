@@ -1,28 +1,63 @@
 @import "tailwindcss";
 
 /*
- * 🎨 主題色彩：之後決定視覺風格時，只要修改這一區的顏色就能換掉整個網站的風格。
+ * 🎨 主題色彩（60・30・10 配色法則）
+ *  60% 主色調：暖白／米灰（canvas、surface、card）→ 畫面基調，大面積、低飽和、明亮
+ *  30% 輔助色：近黑墨色（ink、body、muted）→ 文字與結構，負責對比與層次
+ *  10% 點綴色：萊姆綠（brand）→ 只用在行動按鈕、重點字、選取狀態
+ * 想換風格時，只要改這一區。
  */
 @theme {
-  --color-canvas: #f6f7fb;      /* 網頁背景 */
-  --color-surface: #ffffff;     /* 卡片、面板背景 */
-  --color-ink: #111827;         /* 主要文字 */
-  --color-muted: #6b7280;       /* 次要文字 */
-  --color-line: #e5e7eb;        /* 邊框 */
-  --color-brand: #4338ca;       /* 品牌主色 */
-  --color-brand-soft: #eef2ff;  /* 品牌淡色 */
-  --color-star: #f59e0b;        /* 星星 */
+  /* 60%：背景與表面（暖色、低飽和） */
+  --color-canvas: #f2f1ed;       /* 頁面最外層背景 */
+  --color-surface: #fafaf8;      /* 主要面板、輸入框 */
+  --color-card: #edece7;         /* 課程卡片底色 */
+  --color-chip: #e6e5e0;         /* 標籤、選取列、次要按鈕 */
+  --color-line: #e3e1db;         /* 邊框、分隔線 */
 
-  --font-sans: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  /* 30%：文字（由深到淺三層） */
+  --color-ink: #1b1b18;          /* 標題、重要文字 */
+  --color-body: #4a4a44;         /* 內文 */
+  --color-muted: #8c8b84;        /* 說明、數字、標籤 */
+
+  /* 10%：點綴色（萊姆綠） */
+  --color-brand: #9fe870;        /* 主要按鈕、重點字底色 */
+  --color-brand-strong: #8bdb59; /* 按鈕滑過 */
+  --color-brand-soft: #e7f6da;   /* 淡綠標籤底色 */
+  --color-brand-ink: #2c5410;    /* 淡綠底上的文字 */
+
+  --font-sans: "Inter", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  @apply bg-canvas text-ink font-sans antialiased;
+  @apply bg-canvas text-body font-sans antialiased;
+  font-feature-settings: "ss01", "cv11";
+}
+
+/* 大標題：極粗、字距收緊，做出與內文的強烈對比 */
+.text-display {
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: var(--color-ink);
+}
+
+/* 小節標籤（如側欄的「科目」「費用」） */
+.text-eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted);
 }
 
 /* ===== 翻轉卡片 ===== */
 .flip-card {
-  perspective: 1200px;
+  perspective: 1400px;
 }
 
 .flip-card-inner {
@@ -40,6 +75,10 @@ body {
   transform: rotateY(180deg);
 }
 
+.flip-card:focus-visible {
+  outline: none;
+}
+
 .flip-card-face {
   position: absolute;
   inset: 0;
@@ -51,7 +90,18 @@ body {
   transform: rotateY(180deg);
 }
 
+/* FAQ 手風琴：隱藏預設的三角形 */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
   .flip-card-inner {
     transition: none;
   }

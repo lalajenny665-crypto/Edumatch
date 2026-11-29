@@ -19,7 +19,7 @@ const NOT_FOUND_PATTERNS = [
 ]
 
 // 這些網站會擋自動化程式，或內容要等網頁程式載入後才出現，需要手動點開確認
-const MANUAL_CHECK_HOSTS = ['bilibili.com', 'ctld.video.nccu.edu.tw']
+const MANUAL_CHECK_HOSTS = ['bilibili.com']
 
 // 這些狀態碼通常代表「網站擋掉自動程式」，用瀏覽器打開多半是正常的
 const BLOCKED_STATUS = [401, 403, 429]

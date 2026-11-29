@@ -92,7 +92,7 @@
   },
   {
     "id": "mit-6100l",
-    "subject": "Python 程式設計",
+    "subject": "程式設計",
     "title": "Introduction to CS and Programming using Python（6.100L）",
     "instructor": "Ana Bell",
     "school": "MIT",
@@ -135,7 +135,7 @@
   },
   {
     "id": "py4e-coursera",
-    "subject": "Python 程式設計",
+    "subject": "程式設計",
     "title": "Programming for Everybody（Getting Started with Python）",
     "instructor": "Charles Severance",
     "school": "University of Michigan",
@@ -180,7 +180,7 @@
   },
   {
     "id": "cs50p",
-    "subject": "Python 程式設計",
+    "subject": "程式設計",
     "title": "CS50P：Introduction to Programming with Python",
     "instructor": "David J. Malan",
     "school": "Harvard University",
@@ -848,7 +848,7 @@
   },
   {
     "id": "ntu-econ-lin",
-    "subject": "經濟學原理",
+    "subject": "經濟學",
     "title": "經濟學原理",
     "instructor": "林明仁",
     "school": "國立臺灣大學 經濟系",
@@ -861,8 +861,8 @@
     "hasSlides": true,
     "hasCode": false,
     "keywords": [
-      "經濟學",
       "經濟學原理",
+      "經濟學",
       "經原",
       "Mankiw",
       "總體經濟"
@@ -893,7 +893,7 @@
   },
   {
     "id": "mit-1401-2023",
-    "subject": "經濟學原理",
+    "subject": "經濟學",
     "title": "Principles of Microeconomics（14.01，Fall 2023）",
     "instructor": "Jonathan Gruber",
     "school": "MIT",
@@ -935,53 +935,8 @@
     }
   },
   {
-    "id": "nccu-econ-lo",
-    "subject": "經濟學原理",
-    "title": "生活中的經濟學",
-    "instructor": "羅光達",
-    "school": "國立政治大學 財政學系",
-    "platform": "OCW",
-    "platformLabel": "政大 OCW",
-    "url": "https://ctld.video.nccu.edu.tw/dir/documentBrowse/2149?display=20",
-    "fee": "free",
-    "year": null,
-    "language": "zh",
-    "hasSlides": false,
-    "hasCode": false,
-    "keywords": [
-      "經濟學",
-      "經濟學原理",
-      "生活經濟",
-      "政大",
-      "入門"
-    ],
-    "verifyText": "羅光達",
-    "ai": {
-      "summary": "政大財政系以大學生「平平」的日常故事串起經濟學，從機會成本、供需、彈性講到邊際分析，例子貼近台灣生活，非商管也能輕鬆上手。",
-      "difficulty": 1,
-      "targets": [
-        "非商管科系的通識需求",
-        "第一次接觸經濟學的人"
-      ],
-      "topics": [
-        "機會成本與比較利益",
-        "供給與需求",
-        "彈性",
-        "邊際分析",
-        "市場失靈與政府角色"
-      ],
-      "style": [
-        "生活化例子",
-        "故事式教學",
-        "分段短講"
-      ],
-      "duration": "31 支影片"
-    },
-    "yearLabel": "年份未標示"
-  },
-  {
     "id": "coursera-uiuc-micro",
-    "subject": "經濟學原理",
+    "subject": "經濟學",
     "title": "Microeconomics Principles",
     "instructor": "José J. Vázquez-Cognet",
     "school": "University of Illinois Urbana-Champaign",
@@ -1160,8 +1115,8 @@
   },
   {
     "id": "ntu-crim-special-wang",
-    "subject": "刑法分則",
-    "title": "刑法分則",
+    "subject": "刑法",
+    "title": "刑法",
     "instructor": "王皇玉",
     "school": "國立臺灣大學 法律學系",
     "platform": "OCW",
@@ -1175,7 +1130,7 @@
     "keywords": [
       "刑法",
       "刑分",
-      "刑法分則",
+      "刑法",
       "法律",
       "國考"
     ],
@@ -1205,7 +1160,7 @@
   },
   {
     "id": "ntu-crim-general-wang",
-    "subject": "刑法分則",
+    "subject": "刑法",
     "title": "刑法總則（修刑法分則前的先修課）",
     "instructor": "王皇玉",
     "school": "國立臺灣大學 法律學系",
@@ -1782,5 +1737,2512 @@
       "duration": "完整學期（頻道含多個年度版本）"
     },
     "yearLabel": "2022 起逐年更新"
+  },
+  {
+    "id": "nycu-ics-chien",
+    "subject": "計算機概論",
+    "title": "計算機概論（一）",
+    "instructor": "簡紋濱",
+    "school": "國立陽明交通大學 電子物理學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?post_type=course_page&p=51908",
+    "fee": "free",
+    "year": 2021,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "計概",
+      "計算機概論",
+      "CPU",
+      "HTML",
+      "LaTeX",
+      "DOS"
+    ],
+    "verifyText": "簡紋濱",
+    "ai": {
+      "summary": "從電晶體一路講到 CPU 電路與作業系統，再實際教 DOS 批次檔、HTML 與 LaTeX，偏「認識電腦怎麼運作＋實用工具」，不是純程式課。",
+      "difficulty": 2,
+      "targets": [
+        "非資工的理工科大一",
+        "想搞懂電腦硬體原理的人"
+      ],
+      "topics": [
+        "電晶體與數位電路",
+        "CPU 架構",
+        "作業系統與 DOS 批次檔",
+        "HTML 網頁標記語言",
+        "LaTeX 數學排版"
+      ],
+      "style": [
+        "由硬體到軟體",
+        "實用工具導向",
+        "系統性講授"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "110 學年度"
+  },
+  {
+    "id": "nycu-icp-wen",
+    "subject": "計算機概論",
+    "title": "計算機概論與程式設計",
+    "instructor": "溫宏斌",
+    "school": "國立陽明交通大學 電機工程學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?post_type=course_page&p=61679",
+    "fee": "free",
+    "year": 2010,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "計概",
+      "程式設計",
+      "C",
+      "電機系"
+    ],
+    "verifyText": "溫宏斌",
+    "ai": {
+      "summary": "交大電機系大一必修，一門課同時打底計算機概論與 C 程式設計，觀念講解後馬上接程式練習，適合電機電子類新生。",
+      "difficulty": 3,
+      "targets": [
+        "電機／電子系大一",
+        "想把計概和程式一起學的人"
+      ],
+      "topics": [
+        "電腦組成與數字系統",
+        "C 語言基本語法",
+        "流程控制與函式",
+        "陣列與指標",
+        "基礎資料結構"
+      ],
+      "style": [
+        "觀念＋實作並重",
+        "程式實作導向",
+        "系統性講授"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "99 學年度"
+  },
+  {
+    "id": "ncu-ics-liu",
+    "subject": "計算機概論",
+    "title": "計算機概論（C 語言）",
+    "instructor": "劉建男",
+    "school": "國立中央大學 電機工程學系",
+    "platform": "NCUx",
+    "platformLabel": "中央大學 NCUx",
+    "url": "https://ncuxms.ncu.edu.tw/course/372",
+    "fee": "free",
+    "year": 2023,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "計概",
+      "C",
+      "C++",
+      "程式設計",
+      "指標"
+    ],
+    "verifyText": "計算機概論",
+    "ai": {
+      "summary": "名為計概、實為完整的 C 語言課：從基本語法、指標、字串到檔案處理，最後銜接 C++ 類別與物件，內容涵蓋完整。",
+      "difficulty": 3,
+      "targets": [
+        "想系統學 C 語言的理工生",
+        "準備學 C++ 的人"
+      ],
+      "topics": [
+        "C 程式基本概念與流程控制",
+        "函式與陣列",
+        "指標與字串",
+        "結構與檔案處理",
+        "C++ 類別與物件入門"
+      ],
+      "style": [
+        "程式實作導向",
+        "範例豐富",
+        "系統性講授"
+      ],
+      "duration": "約 18 小時"
+    },
+    "feeNote": "免費；需註冊 NCUx 帳號後報名觀看"
+  },
+  {
+    "id": "ntu-pd-kung",
+    "subject": "程式設計",
+    "title": "程式設計（C++）",
+    "instructor": "孔令傑",
+    "school": "國立臺灣大學 資訊管理學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/111S107",
+    "fee": "free",
+    "year": 2022,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "程式設計",
+      "C++",
+      "C",
+      "資管",
+      "Programming Design"
+    ],
+    "verifyText": "程式設計",
+    "ai": {
+      "summary": "台大資管系的 C++ 程式設計，不只教「寫對」，也要求寫得快、省記憶體、好維護；後半段進入類別、繼承與樣板。",
+      "difficulty": 3,
+      "targets": [
+        "資管／商管想學紮實程式的人",
+        "大一程式設計必修預習"
+      ],
+      "topics": [
+        "選擇與重複結構",
+        "陣列、函式與遞迴",
+        "複雜度與指標",
+        "類別與運算子多載",
+        "繼承、多型與樣板"
+      ],
+      "style": [
+        "程式實作導向",
+        "重視程式品質",
+        "系統性講授"
+      ],
+      "duration": "一學期（16 個單元）"
+    },
+    "yearLabel": "111 學年度"
+  },
+  {
+    "id": "ntu-py-ho",
+    "subject": "程式設計",
+    "title": "Python 程式設計基礎課程",
+    "instructor": "何承遠",
+    "school": "國立臺灣大學 資訊管理學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/111S106",
+    "fee": "free",
+    "year": 2022,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": true,
+    "keywords": [
+      "Python",
+      "程式設計",
+      "解題",
+      "邏輯"
+    ],
+    "verifyText": "Python",
+    "ai": {
+      "summary": "10 講的 Python 解題課，每講先快速複習語法，再用大量時間示範如何拆解問題；重點是解題邏輯，而不是背指令。",
+      "difficulty": 2,
+      "targets": [
+        "學過一點 Python 想練解題的人",
+        "準備程式檢定的學生"
+      ],
+      "topics": [
+        "Python 基本指令快速回顧",
+        "條件與迴圈解題",
+        "串列與字串處理",
+        "函式設計",
+        "常見題型拆解"
+      ],
+      "style": [
+        "解題導向",
+        "短小精練",
+        "程式實作導向"
+      ],
+      "duration": "10 講"
+    },
+    "yearLabel": "111 學年度"
+  },
+  {
+    "id": "nthu-prog1-chen",
+    "subject": "程式設計",
+    "title": "計算機程式設計一（C 語言）",
+    "instructor": "陳煥宗",
+    "school": "國立清華大學 資訊工程學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/268",
+    "fee": "free",
+    "year": 2020,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "程式設計",
+      "C",
+      "C Primer Plus",
+      "Online Judge",
+      "資工"
+    ],
+    "verifyText": "計算機程式設計一",
+    "ai": {
+      "summary": "清大資工系大一必修的 C 語言課，以 C Primer Plus 為課本，搭配 Online Judge 上機題、兩次期中與期末專題，強度是資工系等級。",
+      "difficulty": 3,
+      "targets": [
+        "資工系大一",
+        "想用 OJ 刷題練基本功的人"
+      ],
+      "topics": [
+        "C 語法與基本輸入輸出",
+        "流程控制",
+        "函式與遞迴",
+        "陣列、指標與字串",
+        "基礎資料結構與演算法"
+      ],
+      "style": [
+        "程式實作導向",
+        "OJ 上機練習",
+        "作業份量重"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "108 學年度"
+  },
+  {
+    "id": "nthu-prog2-chen",
+    "subject": "程式設計",
+    "title": "計算機程式設計二（C/C++）",
+    "instructor": "陳煥宗",
+    "school": "國立清華大學 資訊工程學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/323",
+    "fee": "free",
+    "year": 2023,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "程式設計",
+      "C++",
+      "C",
+      "資工",
+      "Online Judge"
+    ],
+    "verifyText": "2022 計算機程式設計2",
+    "ai": {
+      "summary": "延續程設一，用 C/C++ 實作來認識資工基礎知識，難度明顯提高；建議先修完程設一或能解出程設一期末考程度的題目。",
+      "difficulty": 4,
+      "targets": [
+        "修完程設一的資工生",
+        "想挑戰進階 C/C++ 的人"
+      ],
+      "topics": [
+        "進階指標與動態記憶體",
+        "遞迴與資料結構實作",
+        "C++ 物件導向",
+        "STL 容器",
+        "期中期末上機考"
+      ],
+      "style": [
+        "程式實作導向",
+        "難度高",
+        "需先修程設一"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "111 學年度"
+  },
+  {
+    "id": "niu-cprog-2020",
+    "subject": "程式設計",
+    "title": "計算機程式（C 語言，2020 年版）",
+    "instructor": "宜蘭大學 電機系",
+    "school": "國立宜蘭大學",
+    "platform": "OCW",
+    "platformLabel": "宜大 OCW",
+    "url": "https://ocw.niu.edu.tw/course/view.php?id=66",
+    "fee": "free",
+    "year": 2020,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": true,
+    "keywords": [
+      "程式設計",
+      "C",
+      "指標",
+      "鏈結串列"
+    ],
+    "verifyText": "計算機程式",
+    "ai": {
+      "summary": "15 個單元的 C 語言課，從資料型態、選擇與迴圈一路到指標、檔案處理與鏈結串列，每單元一支影片，結構清楚好跟。",
+      "difficulty": 2,
+      "targets": [
+        "C 語言初學者",
+        "想按單元複習 C 的人"
+      ],
+      "topics": [
+        "C 語言基本資料型態",
+        "格式化輸入輸出與運算",
+        "選擇敘述與副程式",
+        "陣列、字串與指標",
+        "檔案處理與動態記憶體"
+      ],
+      "style": [
+        "單元短小",
+        "程式實作導向",
+        "可訪客瀏覽"
+      ],
+      "duration": "15 個單元"
+    }
+  },
+  {
+    "id": "ntu-calc1-tsai",
+    "subject": "微積分",
+    "title": "微積分 1（單變數微分）",
+    "instructor": "蔡國榮",
+    "school": "國立臺灣大學 數學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/111S102",
+    "fee": "free",
+    "year": 2022,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "Calculus",
+      "導數",
+      "均值定理",
+      "理工"
+    ],
+    "verifyText": "Calculus (1)",
+    "ai": {
+      "summary": "台大數學系微積分系列第一模組，專講單變數微分：導數定義、微分技巧、極值、均值定理與函數作圖，搭配助教課。",
+      "difficulty": 3,
+      "targets": [
+        "理工科大一",
+        "想打好微分基礎的人"
+      ],
+      "topics": [
+        "導數定義",
+        "微分規則與技巧",
+        "極值分析",
+        "均值定理",
+        "函數圖形描繪"
+      ],
+      "style": [
+        "定理推導嚴謹",
+        "附助教課",
+        "系統性講授"
+      ],
+      "duration": "一個模組（約半學期）"
+    },
+    "yearLabel": "111 學年度"
+  },
+  {
+    "id": "ntu-calc2-tsai",
+    "subject": "微積分",
+    "title": "微積分 2（積分）",
+    "instructor": "蔡國榮",
+    "school": "國立臺灣大學 數學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/111S103",
+    "fee": "free",
+    "year": 2022,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "Calculus",
+      "積分",
+      "微積分基本定理"
+    ],
+    "verifyText": "Calculus (2)",
+    "ai": {
+      "summary": "接續微積分 1，進入黎曼積分、微積分基本定理、面積與體積計算，最後帶到一階微分方程。",
+      "difficulty": 3,
+      "targets": [
+        "修完微分的理工科學生",
+        "準備轉學考的人"
+      ],
+      "topics": [
+        "積分定義與技巧",
+        "微積分基本定理",
+        "面積與體積",
+        "解析幾何應用",
+        "一階微分方程"
+      ],
+      "style": [
+        "定理推導嚴謹",
+        "附助教課",
+        "系統性講授"
+      ],
+      "duration": "一個模組（約半學期）"
+    },
+    "yearLabel": "111 學年度"
+  },
+  {
+    "id": "ntu-calc2-chi",
+    "subject": "微積分",
+    "title": "微積分二",
+    "instructor": "齊震宇",
+    "school": "國立臺灣大學 數學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/104S210",
+    "fee": "free",
+    "year": 2016,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "數學分析",
+      "多變數"
+    ],
+    "verifyText": "微積分二",
+    "ai": {
+      "summary": "齊震宇老師的微積分以「講清楚為什麼」聞名，常從數學史切入，論證細膩，適合想真正理解而不只會算的學生。",
+      "difficulty": 4,
+      "targets": [
+        "數學系或對數學有熱情的人",
+        "想理解定理背後原因的學生"
+      ],
+      "topics": [
+        "級數與收斂",
+        "多變數函數",
+        "偏微分",
+        "重積分",
+        "向量分析初步"
+      ],
+      "style": [
+        "論證細膩",
+        "數學史脈絡",
+        "觀念導向"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "104 學年度"
+  },
+  {
+    "id": "nthu-calc-kao",
+    "subject": "微積分",
+    "title": "微積分一",
+    "instructor": "高淑蓉",
+    "school": "國立清華大學 數學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/7",
+    "fee": "free",
+    "year": 2010,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "極限",
+      "均值定理",
+      "積分技巧"
+    ],
+    "verifyText": "微積分一",
+    "ai": {
+      "summary": "清大 OCW 長年人氣課，高淑蓉老師以嚴格但清楚的教法講完極限、微分、積分與超越函數，網路上還有學生整理的逐字稿筆記。",
+      "difficulty": 3,
+      "targets": [
+        "理工科大一",
+        "微積分卡關想重新學的人"
+      ],
+      "topics": [
+        "極限與連續",
+        "導數與均值定理",
+        "積分與微積分基本定理",
+        "超越函數",
+        "積分技巧"
+      ],
+      "style": [
+        "嚴謹扎實",
+        "人氣課程",
+        "系統性講授"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "99 學年度"
+  },
+  {
+    "id": "nycu-calc-su",
+    "subject": "微積分",
+    "title": "微積分甲（一）",
+    "instructor": "蘇承芳",
+    "school": "國立陽明交通大學 應用數學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?post_type=course_page&p=29728",
+    "fee": "free",
+    "year": 2020,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "Calculus",
+      "Stewart",
+      "單變數"
+    ],
+    "verifyText": "蘇承芳",
+    "ai": {
+      "summary": "使用 Stewart 課本的交大微積分甲，先完整處理單變數的極限、連續、微分與積分，為下學期多變數做好銜接。",
+      "difficulty": 3,
+      "targets": [
+        "理工科大一",
+        "使用 Stewart 課本的學生"
+      ],
+      "topics": [
+        "函數極限與連續",
+        "微分理論",
+        "微分應用",
+        "定積分與不定積分",
+        "積分應用"
+      ],
+      "style": [
+        "系統性講授",
+        "教科書對應清楚"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "109 學年度"
+  },
+  {
+    "id": "ncu-calc-rau",
+    "subject": "微積分",
+    "title": "理工微積分（下學期內容）",
+    "instructor": "饒瑞彬",
+    "school": "國立中央大學 數學系",
+    "platform": "NCUx",
+    "platformLabel": "中央大學 NCUx",
+    "url": "https://ncuxms.ncu.edu.tw/course/423",
+    "fee": "free",
+    "year": 2023,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "級數",
+      "極座標",
+      "向量函數",
+      "多變數"
+    ],
+    "verifyText": "理工微積分",
+    "ai": {
+      "summary": "涵蓋微積分下學期：參數方程與極座標、無窮級數、空間向量、向量函數到多變數函數，章節對應 Stewart 第 10–14 章。",
+      "difficulty": 3,
+      "targets": [
+        "理工科大一下",
+        "要補級數與多變數的人"
+      ],
+      "topics": [
+        "參數方程式與極座標",
+        "無窮數列與級數",
+        "空間向量與內積",
+        "向量函數與空間曲線",
+        "多變數函數"
+      ],
+      "style": [
+        "章節對應課本",
+        "系統性講授"
+      ],
+      "duration": "約 18 小時"
+    },
+    "feeNote": "免費；需註冊 NCUx 帳號後報名觀看"
+  },
+  {
+    "id": "ncku-calc-chiang",
+    "subject": "微積分",
+    "title": "微積分（一）",
+    "instructor": "江中宙",
+    "school": "國立成功大學 數學系",
+    "platform": "OCW",
+    "platformLabel": "成大 OCW",
+    "url": "https://i-ocw.ctld.ncku.edu.tw/site/course_content/arS_S_00219",
+    "fee": "free",
+    "year": 2011,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "極限",
+      "Riemann 積分",
+      "反導函數"
+    ],
+    "verifyText": "微積分(一)",
+    "ai": {
+      "summary": "成大數學系的完整學期錄影，從函數極限與連續性開始討論微積分的理論方法與應用，一路到反導函數與 Riemann 積分。",
+      "difficulty": 3,
+      "targets": [
+        "理工科大一",
+        "想看完整課堂錄影的人"
+      ],
+      "topics": [
+        "函數極限與連續",
+        "微分的理論與方法",
+        "微分應用",
+        "反導函數",
+        "Riemann 積分"
+      ],
+      "style": [
+        "完整課堂錄影",
+        "系統性講授"
+      ],
+      "duration": "約 36 段影片"
+    },
+    "yearLabel": "100 學年度"
+  },
+  {
+    "id": "nccu-calc-tsai",
+    "subject": "微積分",
+    "title": "微積分（商管）",
+    "instructor": "蔡炎龍",
+    "school": "國立政治大學 應用數學系",
+    "platform": "NCCU DKB",
+    "platformLabel": "政大 DKB",
+    "url": "https://ctld.video.nccu.edu.tw/km/1558",
+    "fee": "free",
+    "year": 2013,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "微積分",
+      "GeoGebra",
+      "商管",
+      "函數",
+      "極限"
+    ],
+    "verifyText": "蔡炎龍",
+    "ai": {
+      "summary": "政大蔡炎龍老師一學期教完微積分基礎（函數、極限、導數、積分），會用 GeoGebra 視覺化，對非理工學生相對友善。",
+      "difficulty": 2,
+      "targets": [
+        "商管／社科學生",
+        "數學基礎較弱的人"
+      ],
+      "topics": [
+        "函數概念",
+        "極限",
+        "導數與應用",
+        "積分",
+        "GeoGebra 視覺化"
+      ],
+      "style": [
+        "視覺化輔助",
+        "節奏友善",
+        "完整課堂錄影"
+      ],
+      "duration": "11 堂（每堂約 2.5 小時）"
+    },
+    "yearLabel": "102 學年度"
+  },
+  {
+    "id": "nthu-la-chao",
+    "subject": "線性代數",
+    "title": "線性代數",
+    "instructor": "趙啟超",
+    "school": "國立清華大學 電機工程學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/297",
+    "fee": "free",
+    "year": 2021,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "線性代數",
+      "線代",
+      "Strang",
+      "矩陣",
+      "向量空間",
+      "研究所考試"
+    ],
+    "verifyText": "線性代數",
+    "ai": {
+      "summary": "清大電機系人氣線代，用 Strang 課本、每週四小時講授，從矩陣運算講到向量空間與特徵值，是準備電機研究所的熱門選擇。",
+      "difficulty": 3,
+      "targets": [
+        "電機／資工系大一大二",
+        "準備研究所考試的人"
+      ],
+      "topics": [
+        "線性方程組與矩陣",
+        "向量空間與子空間",
+        "正交性與投影",
+        "行列式",
+        "特徵值與對角化"
+      ],
+      "style": [
+        "人氣課程",
+        "講義完整",
+        "系統性講授"
+      ],
+      "duration": "一學期（每週 4 小時）"
+    },
+    "yearLabel": "101 學年度（110 重製）"
+  },
+  {
+    "id": "nycu-la-juang",
+    "subject": "線性代數",
+    "title": "線性代數（一）",
+    "instructor": "莊重",
+    "school": "國立陽明交通大學 應用數學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?post_type=course_page&p=15258",
+    "fee": "free",
+    "year": 2011,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "線性代數",
+      "向量空間",
+      "線性轉換",
+      "行列式"
+    ],
+    "verifyText": "莊重",
+    "ai": {
+      "summary": "應數系版本的線代，重視理論基礎：向量空間、線性轉換與矩陣、基本列運算、行列式，證明比工程版多。",
+      "difficulty": 4,
+      "targets": [
+        "數學／應數系",
+        "想學理論版線代的人"
+      ],
+      "topics": [
+        "向量空間",
+        "線性轉換與矩陣",
+        "基本列運算與線性方程組",
+        "行列式"
+      ],
+      "style": [
+        "理論導向",
+        "證明較多",
+        "附講義"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "100 學年度"
+  },
+  {
+    "id": "nycu-la-lin",
+    "subject": "線性代數",
+    "title": "Linear Algebra（全英文）",
+    "instructor": "林源倍",
+    "school": "國立陽明交通大學 電機工程學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?course_page=all-course/college-of-electrical-and-computer-engineering/%E7%B7%9A%E6%80%A7%E4%BB%A3%E6%95%B8-linear-algebra-105%E5%AD%B8%E5%B9%B4%E5%BA%A6-%E9%9B%BB%E6%A9%9F%E5%B7%A5%E7%A8%8B%E5%AD%B8%E7%B3%BB-%E6%9E%97%E6%BA%90%E5%80%8D%E8%80%81%E5%B8%AB",
+    "fee": "free",
+    "year": 2016,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "線性代數",
+      "Linear Algebra",
+      "英文授課",
+      "EMI"
+    ],
+    "verifyText": "林源倍",
+    "ai": {
+      "summary": "交大電機系全英文授課的線代，使用 Spence／Insel／Friedberg 課本，適合想用英文學專業數學的電機學生。",
+      "difficulty": 3,
+      "targets": [
+        "電機系學生",
+        "想練英文授課的人"
+      ],
+      "topics": [
+        "Matrices and systems of equations",
+        "Vector spaces",
+        "Linear transformations",
+        "Determinants",
+        "Eigenvalues"
+      ],
+      "style": [
+        "全英文授課",
+        "系統性講授"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "105 學年度"
+  },
+  {
+    "id": "nycu-la-wu",
+    "subject": "線性代數",
+    "title": "線性代數（工工版）",
+    "instructor": "巫木誠",
+    "school": "國立陽明交通大學 工業工程與管理學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?post_type=course_page&p=73105",
+    "fee": "free",
+    "year": 2008,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "線性代數",
+      "工業工程",
+      "管理"
+    ],
+    "verifyText": "巫木誠",
+    "ai": {
+      "summary": "工業工程與管理系的線代，偏應用與計算，對非數學本科、之後要學作業研究或最佳化的學生比較好上手。",
+      "difficulty": 2,
+      "targets": [
+        "工管／工工系學生",
+        "偏應用取向的人"
+      ],
+      "topics": [
+        "矩陣運算",
+        "線性方程組",
+        "向量空間",
+        "特徵值",
+        "應用案例"
+      ],
+      "style": [
+        "應用導向",
+        "計算為主"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "97 學年度"
+  },
+  {
+    "id": "ncu-la-chen",
+    "subject": "線性代數",
+    "title": "線性代數（一）",
+    "instructor": "陳燕美",
+    "school": "國立中央大學 數學系",
+    "platform": "NCUx",
+    "platformLabel": "中央大學 NCUx",
+    "url": "https://ncuxms.ncu.edu.tw/course/366",
+    "fee": "free",
+    "year": 2023,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "線性代數",
+      "向量空間",
+      "線性轉換",
+      "矩陣"
+    ],
+    "verifyText": "線性代數",
+    "ai": {
+      "summary": "精簡的三單元線代：向量空間、線性轉換、矩陣與線性方程組，約 9 小時，適合快速複習核心觀念。",
+      "difficulty": 2,
+      "targets": [
+        "想快速複習線代的人",
+        "期中考前抓重點"
+      ],
+      "topics": [
+        "向量空間",
+        "線性轉換",
+        "矩陣與線性方程組"
+      ],
+      "style": [
+        "精簡重點",
+        "短時間複習"
+      ],
+      "duration": "約 9 小時"
+    },
+    "feeNote": "免費；需註冊 NCUx 帳號後報名觀看"
+  },
+  {
+    "id": "nccu-la-tzeng",
+    "subject": "線性代數",
+    "title": "線性代數（一）",
+    "instructor": "曾正男",
+    "school": "國立政治大學 應用數學系",
+    "platform": "NCCU DKB",
+    "platformLabel": "政大 DKB",
+    "url": "https://ctld.video.nccu.edu.tw/km/1553",
+    "fee": "free",
+    "year": 2009,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": true,
+    "keywords": [
+      "線性代數",
+      "資料處理",
+      "程式",
+      "應用"
+    ],
+    "verifyText": "曾正男",
+    "ai": {
+      "summary": "由低維度循序漸進到高維度，並要求學生自己寫程式求解，親身體會資料變大時的困難，每個觀念都配應用範例。",
+      "difficulty": 3,
+      "targets": [
+        "對資料分析有興趣的人",
+        "想邊學線代邊寫程式的人"
+      ],
+      "topics": [
+        "低維度向量與矩陣",
+        "高維度推廣",
+        "線性方程組求解",
+        "程式實作求解",
+        "應用範例"
+      ],
+      "style": [
+        "應用導向",
+        "搭配程式實作"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "98 學年度"
+  },
+  {
+    "id": "ntu-la-lian",
+    "subject": "線性代數",
+    "title": "線性代數與行列生活算計",
+    "instructor": "連豊力",
+    "school": "國立臺灣大學 電機工程學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/103S117",
+    "fee": "free",
+    "year": 2014,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "線性代數",
+      "通識",
+      "矩陣",
+      "特徵值",
+      "生活應用"
+    ],
+    "verifyText": "線性代數與行列生活算計",
+    "ai": {
+      "summary": "台大通識型線代，用「去哪家便利商店」這類生活決策引入矩陣與特徵值，著重理解多因素的因果關係，門檻較低。",
+      "difficulty": 2,
+      "targets": [
+        "非理工科想認識線代的人",
+        "通識選修"
+      ],
+      "topics": [
+        "矩陣與向量表示資料",
+        "線性運算模式",
+        "特徵值與特徵向量",
+        "多因素權重分析"
+      ],
+      "style": [
+        "生活化案例",
+        "通識取向",
+        "觀念導向"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "103 學年度"
+  },
+  {
+    "id": "nycu-stats1-tang",
+    "subject": "統計學",
+    "title": "統計學（一）基礎統計",
+    "instructor": "唐麗英",
+    "school": "國立陽明交通大學 工業工程與管理學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?post_type=course_page&p=80211",
+    "fee": "free",
+    "year": 2020,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "統計",
+      "機率",
+      "抽樣分布",
+      "信賴區間",
+      "工業工程"
+    ],
+    "verifyText": "唐麗英",
+    "ai": {
+      "summary": "交大工工系的基礎統計，從統計量、圖表到機率分布、抽樣分布與信賴區間，例子多取自產品研發、製程管制等工業情境。",
+      "difficulty": 2,
+      "targets": [
+        "理工／管理學院大二",
+        "需要統計做數據分析的人"
+      ],
+      "topics": [
+        "統計量與統計圖表",
+        "機率與機率分布",
+        "離散與連續分布",
+        "抽樣分布",
+        "信賴區間估計"
+      ],
+      "style": [
+        "應用案例多",
+        "系統性講授"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "109 學年度"
+  },
+  {
+    "id": "nycu-stats2-tang",
+    "subject": "統計學",
+    "title": "統計學（二）進階統計",
+    "instructor": "唐麗英",
+    "school": "國立陽明交通大學 工業工程與管理學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?post_type=course_page&p=80150",
+    "fee": "free",
+    "year": 2019,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "統計",
+      "假設檢定",
+      "ANOVA",
+      "迴歸",
+      "無母數"
+    ],
+    "verifyText": "唐麗英",
+    "ai": {
+      "summary": "統計學（一）的續集：小樣本推論、假設檢定、變異數分析、迴歸、類別資料與無母數方法，修完就能應付多數實證研究。",
+      "difficulty": 3,
+      "targets": [
+        "修完基礎統計的學生",
+        "要寫專題或論文做分析的人"
+      ],
+      "topics": [
+        "小樣本統計推論",
+        "假設檢定",
+        "變異數分析",
+        "迴歸分析",
+        "類別資料與無母數分析"
+      ],
+      "style": [
+        "應用案例多",
+        "系統性講授"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "107 學年度"
+  },
+  {
+    "id": "ntu-stats-liu",
+    "subject": "統計學",
+    "title": "統計學（含 SAS／Excel 實習）",
+    "instructor": "劉仁沛、蔡政安",
+    "school": "國立臺灣大學 農藝學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/102S113",
+    "fee": "free",
+    "year": 2013,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "統計",
+      "SAS",
+      "Excel",
+      "t 檢定",
+      "卡方檢定",
+      "迴歸"
+    ],
+    "verifyText": "統計學",
+    "ai": {
+      "summary": "由美國統計學會會士劉仁沛教授合授，從敘述統計一路到迴歸與無母數分析，另有實習課教 SAS 與 Excel 報表解讀。",
+      "difficulty": 3,
+      "targets": [
+        "生農／醫學院學生",
+        "想學統計軟體實作的人"
+      ],
+      "topics": [
+        "敘述統計與機率",
+        "常態與抽樣分配",
+        "估計與假設檢定",
+        "t 檢定、卡方與 ANOVA",
+        "相關與迴歸"
+      ],
+      "style": [
+        "附軟體實習",
+        "系統性講授"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "102 學年度"
+  },
+  {
+    "id": "nccu-mathstat-liu",
+    "subject": "統計學",
+    "title": "數理統計學",
+    "instructor": "劉惠美",
+    "school": "國立政治大學 統計學系",
+    "platform": "NCCU DKB",
+    "platformLabel": "政大 DKB",
+    "url": "https://ctld.video.nccu.edu.tw/km/1167",
+    "fee": "free",
+    "year": 2018,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "數理統計",
+      "機率",
+      "隨機變數",
+      "估計理論"
+    ],
+    "verifyText": "劉惠美",
+    "ai": {
+      "summary": "統計系的數理統計，先修微積分，從機率、隨機變數與分布推導到估計與檢定理論，是讀統計研究所的必經之路。",
+      "difficulty": 4,
+      "targets": [
+        "統計／數學系大三",
+        "準備統計研究所的人"
+      ],
+      "topics": [
+        "機率",
+        "隨機變數與分布",
+        "特殊機率分布",
+        "抽樣分布",
+        "估計與檢定理論"
+      ],
+      "style": [
+        "理論推導",
+        "數學要求高"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "107 學年度"
+  },
+  {
+    "id": "nycu-ml-lee",
+    "subject": "機器學習",
+    "title": "機器學習 Machine Learning",
+    "instructor": "李育杰",
+    "school": "國立陽明交通大學 應用數學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?post_type=course_page&p=29482",
+    "fee": "free",
+    "year": 2020,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "機器學習",
+      "ML",
+      "SVM",
+      "核方法",
+      "降維",
+      "分群"
+    ],
+    "verifyText": "李育杰",
+    "ai": {
+      "summary": "應數系角度的機器學習，涵蓋線性與非線性模型、核方法、降維、分群到深度學習，數學推導比工程取向的課更完整。",
+      "difficulty": 4,
+      "targets": [
+        "數學底子好的理工生",
+        "想理解 ML 數學原理的人"
+      ],
+      "topics": [
+        "線性模型",
+        "非線性模型與核方法",
+        "降維",
+        "非監督式學習（分群）",
+        "深度學習"
+      ],
+      "style": [
+        "數學推導完整",
+        "觀念導向"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "108 學年度"
+  },
+  {
+    "id": "nthu-dl-wu",
+    "subject": "機器學習",
+    "title": "深度學習 Deep Learning",
+    "instructor": "吳尚鴻",
+    "school": "國立清華大學 資訊工程學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/242",
+    "fee": "free",
+    "year": 2018,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "深度學習",
+      "Deep Learning",
+      "CNN",
+      "RNN",
+      "TensorFlow"
+    ],
+    "verifyText": "深度學習",
+    "ai": {
+      "summary": "清大資工的深度學習，先快速複習傳統機器學習，再講 CNN、RNN 等架構為何有效，附實作 Lab；課程說明與投影片為英文。",
+      "difficulty": 4,
+      "targets": [
+        "資工系大三以上",
+        "修過 ML 想進階的人"
+      ],
+      "topics": [
+        "機器學習基礎回顧",
+        "深度學習與傳統 ML 差異",
+        "CNN 與影像",
+        "RNN 與自然語言",
+        "實作 Lab"
+      ],
+      "style": [
+        "英文投影片",
+        "附實作 Lab",
+        "觀念＋實作"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "107 學年度"
+  },
+  {
+    "id": "nthu-econ-reason1",
+    "subject": "經濟學",
+    "title": "經濟思辨一",
+    "instructor": "朱敬一",
+    "school": "國立清華大學 經濟學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/244",
+    "fee": "free",
+    "year": 2019,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "經濟思辨",
+      "個體經濟",
+      "跨領域",
+      "法律經濟",
+      "演化生物學"
+    ],
+    "verifyText": "經濟思辨一",
+    "ai": {
+      "summary": "中研院院士朱敬一給非經濟系學生的課：從個體經濟概念出發，串連法律、演化生物學、國際關係，訓練用經濟邏輯分析真實問題。",
+      "difficulty": 2,
+      "targets": [
+        "非財經本科的各系學生",
+        "喜歡跨領域思考的人"
+      ],
+      "topics": [
+        "個體經濟基本概念",
+        "經濟學與法律",
+        "經濟學與演化生物學",
+        "經濟學與國際關係",
+        "多面向問題分析"
+      ],
+      "style": [
+        "跨領域",
+        "思辨導向",
+        "院士授課"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "108 學年度"
+  },
+  {
+    "id": "nthu-econ-reason2",
+    "subject": "經濟學",
+    "title": "經濟思辨二",
+    "instructor": "朱敬一",
+    "school": "國立清華大學 經濟學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/254",
+    "fee": "free",
+    "year": 2020,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "經濟思辨",
+      "市場失靈",
+      "資訊經濟學",
+      "國際金融",
+      "永續發展"
+    ],
+    "verifyText": "經濟思辨二",
+    "ai": {
+      "summary": "經濟思辨一的下半學期，進入競爭市場、資訊經濟學、市場失靈與永續發展、國際金融等主題，仍以非本科生為對象。",
+      "difficulty": 2,
+      "targets": [
+        "修完經濟思辨一的人",
+        "對時事經濟議題有興趣的人"
+      ],
+      "topics": [
+        "競爭市場",
+        "資訊經濟學",
+        "市場失靈與永續發展",
+        "國際金融"
+      ],
+      "style": [
+        "跨領域",
+        "思辨導向",
+        "時事連結"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "108 學年度"
+  },
+  {
+    "id": "niu-micro-chen",
+    "subject": "經濟學",
+    "title": "個體經濟學",
+    "instructor": "陳凱俐",
+    "school": "國立宜蘭大學 應用經濟與管理學系",
+    "platform": "OCW",
+    "platformLabel": "宜大 OCW",
+    "url": "https://ocw.niu.edu.tw/course/view.php?id=35",
+    "fee": "free",
+    "year": 2016,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "個體經濟",
+      "Microeconomics",
+      "Slutsky",
+      "消費者理論",
+      "獨占"
+    ],
+    "verifyText": "個體經濟學",
+    "ai": {
+      "summary": "宜大應經系完整課堂錄影（14 週），從供需、效用、Slutsky 方程式到生產成本、完全競爭與獨占差別取價，是中級個經程度。",
+      "difficulty": 3,
+      "targets": [
+        "經濟／應經系大二",
+        "準備經濟研究所的人"
+      ],
+      "topics": [
+        "供給需求與市場均衡",
+        "偏好、預算與消費者均衡",
+        "Slutsky 方程式與福利測度",
+        "生產與成本函數",
+        "完全競爭與獨占"
+      ],
+      "style": [
+        "完整課堂錄影",
+        "中級程度",
+        "可訪客瀏覽"
+      ],
+      "duration": "14 週課堂錄影"
+    },
+    "yearLabel": "105 學年度"
+  },
+  {
+    "id": "ntu-econ-wu",
+    "subject": "經濟學",
+    "title": "經濟學原理",
+    "instructor": "吳聰敏",
+    "school": "國立臺灣大學 經濟學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/110S112",
+    "fee": "free",
+    "year": 2021,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "經濟學原理",
+      "個體經濟",
+      "總體經濟",
+      "外部性",
+      "央行"
+    ],
+    "verifyText": "經濟學原理",
+    "ai": {
+      "summary": "台大經濟系吳聰敏老師的一學年經原：上學期價格理論（消費者、廠商、價格管制、外部性），下學期所得理論（成長、景氣、央行與匯率）。",
+      "difficulty": 2,
+      "targets": [
+        "經濟系大一",
+        "想一次學完個經＋總經入門的人"
+      ],
+      "topics": [
+        "消費者與廠商行為",
+        "價格管制與外部性",
+        "儲蓄與投資",
+        "經濟成長與景氣波動",
+        "中央銀行與匯率制度"
+      ],
+      "style": [
+        "系統性講授",
+        "台灣案例"
+      ],
+      "duration": "一學年"
+    },
+    "yearLabel": "110 學年度"
+  },
+  {
+    "id": "ntu-micro-wang",
+    "subject": "經濟學",
+    "title": "個體經濟學原理（含教室實驗）",
+    "instructor": "王道一",
+    "school": "國立臺灣大學 經濟學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/110S109",
+    "fee": "free",
+    "year": 2021,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "個體經濟",
+      "Microeconomics",
+      "實驗經濟學"
+    ],
+    "verifyText": "Principle of Microeconomics",
+    "ai": {
+      "summary": "給沒修過微積分的人的個經原理，特色是整學期穿插課堂實驗，讓學生親身參與市場與賽局，邊玩邊懂經濟直覺。",
+      "difficulty": 2,
+      "targets": [
+        "非經濟系想入門的人",
+        "沒修過微積分的學生"
+      ],
+      "topics": [
+        "供給與需求",
+        "彈性與福利",
+        "市場結構",
+        "賽局與策略",
+        "課堂經濟實驗"
+      ],
+      "style": [
+        "課堂實驗互動",
+        "不需微積分",
+        "附助教課"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "110 學年度"
+  },
+  {
+    "id": "ncu-econ-wang",
+    "subject": "經濟學",
+    "title": "經濟學（上）",
+    "instructor": "王銘正",
+    "school": "國立中央大學 經濟學系",
+    "platform": "NCUx",
+    "platformLabel": "中央大學 NCUx",
+    "url": "https://ncuxms.ncu.edu.tw/course/430",
+    "fee": "free",
+    "year": 2023,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "經濟學",
+      "個體經濟",
+      "Mankiw",
+      "國際貿易"
+    ],
+    "verifyText": "經濟學(上)",
+    "ai": {
+      "summary": "以 Mankiw 課本為主的經濟學入門上學期，聚焦個體：需求供給、市場、國際貿易、廠商行為、環境與租稅；下學期另有總經篇。",
+      "difficulty": 2,
+      "targets": [
+        "經濟學入門者",
+        "使用 Mankiw 課本的學生"
+      ],
+      "topics": [
+        "需求與供給",
+        "市場與國際貿易",
+        "廠商行為與產業組織",
+        "環境問題",
+        "租稅"
+      ],
+      "style": [
+        "教科書對應清楚",
+        "系統性講授"
+      ],
+      "duration": "約 18 小時"
+    },
+    "feeNote": "免費；需註冊 NCUx 帳號後報名觀看"
+  },
+  {
+    "id": "nycu-econ-tan",
+    "subject": "經濟學",
+    "title": "經濟學概論（通識）",
+    "instructor": "譚經緯",
+    "school": "國立陽明交通大學 通識教育中心",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?post_type=course_page&p=102986",
+    "fee": "free",
+    "year": 2012,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "經濟學",
+      "通識",
+      "經濟思維",
+      "生活實例"
+    ],
+    "verifyText": "譚經緯",
+    "ai": {
+      "summary": "為理工學生設計的通識經濟學，刻意減少理論工具，先用生活實例建立學習動機，再引出經濟學看問題的思維方式。",
+      "difficulty": 1,
+      "targets": [
+        "理工科學生的通識選修",
+        "想輕鬆認識經濟學的人"
+      ],
+      "topics": [
+        "經濟學思維方式",
+        "生活實例分析",
+        "供需與價格",
+        "理性與人文的平衡"
+      ],
+      "style": [
+        "生活化案例",
+        "門檻低",
+        "通識取向"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "101 學年度"
+  },
+  {
+    "id": "nthu-micro-chang",
+    "subject": "經濟學",
+    "title": "個體經濟學一",
+    "instructor": "張寶塔",
+    "school": "國立清華大學 經濟學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/82",
+    "fee": "free",
+    "year": 2012,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "個體經濟",
+      "Microeconomics",
+      "效用函數",
+      "無異曲線",
+      "彈性"
+    ],
+    "verifyText": "個體經濟學一",
+    "ai": {
+      "summary": "清大經濟系的中級個經，數學推導與圖形解析都很細，從消費者行為、比較靜態到供給行為，適合要考經研所的人。",
+      "difficulty": 4,
+      "targets": [
+        "經濟系大二",
+        "準備經濟研究所的人"
+      ],
+      "topics": [
+        "消費者行為與效用函數",
+        "無異曲線與需求函數",
+        "比較靜態分析",
+        "彈性",
+        "供給行為"
+      ],
+      "style": [
+        "數學推導細",
+        "圖形解析",
+        "系統性講授"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "101 學年度"
+  },
+  {
+    "id": "nccu-advacct-lin",
+    "subject": "會計學",
+    "title": "高級會計學",
+    "instructor": "林美花",
+    "school": "國立政治大學 會計學系",
+    "platform": "NCCU DKB",
+    "platformLabel": "政大 DKB",
+    "url": "https://ctld.video.nccu.edu.tw/km/1406",
+    "fee": "free",
+    "year": 2010,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "高會",
+      "高級會計",
+      "合併報表",
+      "企業併購",
+      "權益法",
+      "會計師考試"
+    ],
+    "verifyText": "林美花",
+    "ai": {
+      "summary": "政大會計系的高會，切成數十支 5–20 分鐘短片：權益法投資、企業合併、合併報表編製、母子公司交易，非常適合準備會計師考試時逐單元複習。",
+      "difficulty": 4,
+      "targets": [
+        "會計系大三大四",
+        "準備會計師或研究所考試的人"
+      ],
+      "topics": [
+        "權益法投資",
+        "企業合併之會計處理",
+        "收購日合併報表編製",
+        "母子公司間交易",
+        "合併現金流量與所得稅"
+      ],
+      "style": [
+        "短片分段",
+        "考試導向",
+        "附講義"
+      ],
+      "duration": "8 大單元（數十支短片）"
+    },
+    "yearLabel": "99 學年度"
+  },
+  {
+    "id": "nycu-acct2-tsai",
+    "subject": "會計學",
+    "title": "會計學（二）",
+    "instructor": "蔡璧徽",
+    "school": "國立陽明交通大學 管理科學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?course_page=all-course/college-of-management/%E6%9C%83%E8%A8%88%E5%AD%B8%E4%BA%8C-accounting-ii-109%E5%AD%B8%E5%B9%B4%E5%BA%A6-%E7%AE%A1%E7%90%86%E7%A7%91%E5%AD%B8%E7%B3%BB-%E8%94%A1%E7%92%A7%E5%BE%BD%E8%80%81%E5%B8%AB",
+    "fee": "free",
+    "year": 2021,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "會計學",
+      "初會",
+      "負債",
+      "股東權益",
+      "現金流量表"
+    ],
+    "verifyText": "蔡璧徽",
+    "ai": {
+      "summary": "交大管科系的初會下學期，接續會計循環之後的負債、股東權益、投資與現金流量表等主題，適合大一下同步複習。",
+      "difficulty": 2,
+      "targets": [
+        "商管學院大一下",
+        "初會下學期複習"
+      ],
+      "topics": [
+        "負債",
+        "公司債",
+        "股東權益",
+        "投資",
+        "現金流量表"
+      ],
+      "style": [
+        "系統性講授",
+        "附講義"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "109 學年度"
+  },
+  {
+    "id": "nccu-crim1-chen",
+    "subject": "刑法",
+    "title": "刑法（一）總則上",
+    "instructor": "陳志輝",
+    "school": "國立政治大學 法律學系",
+    "platform": "NCCU DKB",
+    "platformLabel": "政大 DKB",
+    "url": "https://ctld.video.nccu.edu.tw/km/1551",
+    "fee": "free",
+    "year": 2010,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "刑法",
+      "刑法總則",
+      "罪刑法定",
+      "構成要件",
+      "因果關係",
+      "國考"
+    ],
+    "verifyText": "陳志輝",
+    "ai": {
+      "summary": "政大法律系完整課堂錄影（每堂近 2 小時），從罪刑法定、刑法適用範圍、犯罪類型講到客觀構成要件與因果關係、客觀歸責。",
+      "difficulty": 3,
+      "targets": [
+        "法律系大一",
+        "準備律師／司法官考試的人"
+      ],
+      "topics": [
+        "罪刑法定原則",
+        "刑法適用範圍與解釋",
+        "犯罪類型與行為理論",
+        "因果關係",
+        "客觀可歸責性"
+      ],
+      "style": [
+        "完整課堂錄影",
+        "學說討論多"
+      ],
+      "duration": "13 堂（每堂約 2 小時）"
+    },
+    "yearLabel": "99 學年度"
+  },
+  {
+    "id": "nccu-crim2-chen",
+    "subject": "刑法",
+    "title": "刑法（二）總則下",
+    "instructor": "陳志輝",
+    "school": "國立政治大學 法律學系",
+    "platform": "NCCU DKB",
+    "platformLabel": "政大 DKB",
+    "url": "https://ctld.video.nccu.edu.tw/km/1552",
+    "fee": "free",
+    "year": 2011,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "刑法",
+      "刑法總則",
+      "未遂",
+      "正犯與共犯",
+      "競合",
+      "國考"
+    ],
+    "verifyText": "陳志輝",
+    "ai": {
+      "summary": "刑法（一）的續集：有責性、未遂犯、錯誤理論、正犯與共犯、不作為犯與過失犯、競合理論，修完總則後再接刑法分則最順。",
+      "difficulty": 4,
+      "targets": [
+        "修完刑法（一）的人",
+        "準備國考的法律系學生"
+      ],
+      "topics": [
+        "有責性與原因自由行為",
+        "未遂犯",
+        "錯誤理論",
+        "正犯與共犯",
+        "不作為犯、過失犯與競合"
+      ],
+      "style": [
+        "完整課堂錄影",
+        "學說討論多"
+      ],
+      "duration": "11 堂（每堂約 2 小時）"
+    },
+    "yearLabel": "99 學年度"
+  },
+  {
+    "id": "nthu-chem-hung",
+    "subject": "普通化學",
+    "title": "普通化學一",
+    "instructor": "洪嘉呈",
+    "school": "國立清華大學 化學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/54",
+    "fee": "free",
+    "year": 2011,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "普化",
+      "普通化學",
+      "Zumdahl",
+      "化學計量",
+      "化學鍵"
+    ],
+    "verifyText": "普通化學一",
+    "ai": {
+      "summary": "以 Zumdahl 課本為主的清大普化，從原子說、化學計量、反應、理想氣體、熱化學到原子結構與化學鍵，涵蓋普化上學期核心。",
+      "difficulty": 2,
+      "targets": [
+        "理工醫農大一",
+        "高中化學銜接"
+      ],
+      "topics": [
+        "原子說與化學計量",
+        "化學反應",
+        "理想氣體",
+        "熱化學與赫士定律",
+        "原子結構、週期表與化學鍵"
+      ],
+      "style": [
+        "系統性講授",
+        "教科書對應清楚"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "100 學年度"
+  },
+  {
+    "id": "ncku-chem-huang",
+    "subject": "普通化學",
+    "title": "普通化學",
+    "instructor": "黃守仁",
+    "school": "國立成功大學 化學系",
+    "platform": "OCW",
+    "platformLabel": "成大 OCW",
+    "url": "https://i-ocw.ctld.ncku.edu.tw/site/course_content/a_pST1S22TA",
+    "fee": "free",
+    "year": 2011,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "普化",
+      "普通化學",
+      "Chemical Principles"
+    ],
+    "verifyText": "普通化學",
+    "ai": {
+      "summary": "成大化學系的完整學期錄影（17 個單元），課堂講授搭配視聽媒體介紹普化原理、知識與應用。",
+      "difficulty": 2,
+      "targets": [
+        "理工醫農大一",
+        "想看完整課堂錄影的人"
+      ],
+      "topics": [
+        "物質與測量",
+        "原子與分子",
+        "化學反應",
+        "熱力學初步",
+        "化學鍵"
+      ],
+      "style": [
+        "完整課堂錄影",
+        "系統性講授"
+      ],
+      "duration": "17 個單元"
+    },
+    "yearLabel": "100 學年度"
+  },
+  {
+    "id": "nthu-phys-wu",
+    "subject": "普通物理",
+    "title": "普通物理（力學篇）",
+    "instructor": "吳國安",
+    "school": "國立清華大學 物理學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/203",
+    "fee": "free",
+    "year": 2017,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "普物",
+      "普通物理",
+      "牛頓力學",
+      "剛體轉動",
+      "特殊相對論"
+    ],
+    "verifyText": "普通物理",
+    "ai": {
+      "summary": "清大普物上學期，從牛頓定律、功與能、動量、剛體轉動、流體、振盪與波一路到特殊相對論，重視推敲問題的邏輯方法。",
+      "difficulty": 3,
+      "targets": [
+        "理工科大一",
+        "物理系預習"
+      ],
+      "topics": [
+        "牛頓力學與向量力",
+        "功、能與守恆律",
+        "動量與多粒子系統",
+        "角動量與剛體轉動",
+        "振盪、波動與特殊相對論"
+      ],
+      "style": [
+        "推導清楚",
+        "附講義",
+        "系統性講授"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "105 學年度"
+  },
+  {
+    "id": "ntu-phys-shih",
+    "subject": "普通物理",
+    "title": "普通物理學（土木系）",
+    "instructor": "石明豐",
+    "school": "國立臺灣大學 物理學系",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/105S111",
+    "fee": "free",
+    "year": 2016,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "普物",
+      "普通物理",
+      "土木",
+      "力學",
+      "電磁",
+      "光學"
+    ],
+    "verifyText": "普通物理學",
+    "ai": {
+      "summary": "開給台大土木系的普物，涵蓋力學、流體、熱學、電磁、光學到近代物理，並連結量測、結構、環境等工程問題。",
+      "difficulty": 3,
+      "targets": [
+        "工學院大一",
+        "想看物理如何用在工程的人"
+      ],
+      "topics": [
+        "力學與流體",
+        "熱學",
+        "電學與磁學",
+        "光學",
+        "近代物理"
+      ],
+      "style": [
+        "工程應用連結",
+        "系統性講授"
+      ],
+      "duration": "一學年"
+    },
+    "yearLabel": "105 學年度"
+  },
+  {
+    "id": "ncku-phys-tien",
+    "subject": "普通物理",
+    "title": "普通物理",
+    "instructor": "田聰",
+    "school": "國立成功大學 物理系",
+    "platform": "OCW",
+    "platformLabel": "成大 OCW",
+    "url": "https://i-ocw.ctld.ncku.edu.tw/site/course_content/bSSp22rp29i",
+    "fee": "free",
+    "year": 2011,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "普物",
+      "普通物理",
+      "牛頓力學",
+      "電磁學"
+    ],
+    "verifyText": "普通物理",
+    "ai": {
+      "summary": "成大物理系 11 個單元的普物錄影，系統地介紹牛頓力學以來的物理學：力學、熱學、電磁學、光學與原子物理。",
+      "difficulty": 3,
+      "targets": [
+        "理工科大一",
+        "想用單元式影片複習的人"
+      ],
+      "topics": [
+        "力學",
+        "熱學",
+        "電磁學",
+        "光學",
+        "原子物理與物質結構"
+      ],
+      "style": [
+        "單元式錄影",
+        "系統性講授"
+      ],
+      "duration": "11 個單元"
+    }
+  },
+  {
+    "id": "niu-phys-huang",
+    "subject": "普通物理",
+    "title": "普通物理一",
+    "instructor": "黃朝曦",
+    "school": "國立宜蘭大學 資訊工程學系",
+    "platform": "OCW",
+    "platformLabel": "宜大 OCW",
+    "url": "https://ocw.niu.edu.tw/course/view.php?id=11",
+    "fee": "free",
+    "year": 2012,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "普物",
+      "普通物理",
+      "力學",
+      "靜電",
+      "例題"
+    ],
+    "verifyText": "普通物理一",
+    "ai": {
+      "summary": "宜大資工系的普物一，從向量、一維二維運動、轉動、振盪到靜電與電場，每講拆成多支短片並附例題講解，加強解題能力。",
+      "difficulty": 2,
+      "targets": [
+        "資電科系大一",
+        "想多看例題解法的人"
+      ],
+      "topics": [
+        "向量與運動學",
+        "粒子系統與圓周運動",
+        "轉動",
+        "振盪運動",
+        "靜電、電場與電偶極"
+      ],
+      "style": [
+        "短片分段",
+        "例題導向",
+        "可訪客瀏覽"
+      ],
+      "duration": "十餘講（每講多支短片）"
+    },
+    "yearLabel": "101 學年度"
+  },
+  {
+    "id": "nthu-elec-king",
+    "subject": "電子學",
+    "title": "電子學（全英文授課）",
+    "instructor": "金雅琴",
+    "school": "國立清華大學 電機工程學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/319",
+    "fee": "free",
+    "year": 2022,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "電子學",
+      "Electronics",
+      "二極體",
+      "電晶體",
+      "放大器",
+      "EMI"
+    ],
+    "verifyText": "電子學",
+    "ai": {
+      "summary": "清大電機系 EMI 電子學，以設計導向講微電子電路：二極體、電晶體、各種放大器組態、頻率響應、差動對與多級放大器。",
+      "difficulty": 4,
+      "targets": [
+        "電機系大二",
+        "想用英文學電子學的人"
+      ],
+      "topics": [
+        "半導體二極體",
+        "電晶體",
+        "放大器組態",
+        "頻率響應",
+        "差動對與多級放大器"
+      ],
+      "style": [
+        "全英文授課",
+        "設計導向",
+        "附講義"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "111 學年度"
+  },
+  {
+    "id": "nthu-ce-lin",
+    "subject": "電子學",
+    "title": "電路與電子學",
+    "instructor": "林永隆",
+    "school": "國立清華大學 資訊工程學系",
+    "platform": "OCW",
+    "platformLabel": "清大 OCW",
+    "url": "https://ocw.nthu.edu.tw/courses/247",
+    "fee": "free",
+    "year": 2019,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "電子學",
+      "電路學",
+      "二極體",
+      "FET",
+      "資工"
+    ],
+    "verifyText": "電路與電子學",
+    "ai": {
+      "summary": "給資工系大二的電路＋電子學合併課，先打底電流、電壓、功率等電路觀念，再進入二極體電路與場效電晶體。",
+      "difficulty": 3,
+      "targets": [
+        "資工系大二",
+        "只需要一門電路電子入門的人"
+      ],
+      "topics": [
+        "基本電路理論",
+        "半導體材料與二極體",
+        "二極體電路",
+        "場效電晶體（FET）"
+      ],
+      "style": [
+        "電路＋電子合併",
+        "系統性講授"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "108 學年度"
+  },
+  {
+    "id": "nycu-osdi-tsao",
+    "subject": "作業系統",
+    "title": "作業系統設計與實作（OSDI）",
+    "instructor": "曹孝櫟",
+    "school": "國立陽明交通大學 資訊工程學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?post_type=course_page&p=84067",
+    "fee": "free",
+    "year": 2015,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": true,
+    "keywords": [
+      "作業系統",
+      "OSDI",
+      "Linux Kernel",
+      "核心",
+      "實作"
+    ],
+    "verifyText": "曹孝櫟",
+    "ai": {
+      "summary": "以 Linux 為基礎講作業系統內部設計，透過一系列實驗模組親手剖析並修改行程、記憶體、檔案與 I/O 子系統，是 OS 的進階實作課。",
+      "difficulty": 5,
+      "targets": [
+        "修過作業系統的資工生",
+        "想碰 Linux 核心的人"
+      ],
+      "topics": [
+        "行程管理",
+        "記憶體管理",
+        "檔案系統",
+        "輸出入系統",
+        "大型原始碼追蹤"
+      ],
+      "style": [
+        "實作導向",
+        "Linux 核心",
+        "難度高"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "104 學年度"
+  },
+  {
+    "id": "nycu-eos-huang",
+    "subject": "作業系統",
+    "title": "嵌入式作業系統",
+    "instructor": "黃育綸",
+    "school": "國立陽明交通大學 電機工程學系",
+    "platform": "OCW",
+    "platformLabel": "陽明交大 OCW",
+    "url": "https://ocw.nycu.edu.tw/?post_type=course_page&p=70188",
+    "fee": "free",
+    "year": 2017,
+    "language": "zh",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "作業系統",
+      "嵌入式",
+      "RTOS",
+      "即時系統",
+      "Embedded"
+    ],
+    "verifyText": "黃育綸",
+    "ai": {
+      "summary": "研究所程度的嵌入式作業系統，以 Real-Time Concepts for Embedded Systems 為課本，介紹即時作業系統的排程、同步與資源管理。",
+      "difficulty": 4,
+      "targets": [
+        "電機／電控研究生",
+        "做嵌入式或 IoT 的人"
+      ],
+      "topics": [
+        "即時系統概念",
+        "任務與排程",
+        "同步與通訊",
+        "中斷與計時器",
+        "記憶體管理"
+      ],
+      "style": [
+        "研究所程度",
+        "英文教材"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "106 學年度"
+  },
+  {
+    "id": "ncku-jp-conv",
+    "subject": "日文",
+    "title": "日文會話班",
+    "instructor": "謝淑惠",
+    "school": "國立成功大學 通識中心",
+    "platform": "OCW",
+    "platformLabel": "成大 OCW",
+    "url": "https://i-ocw.ctld.ncku.edu.tw/site/course_content/FS0S2_0_hhA",
+    "fee": "free",
+    "year": 2023,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "日文",
+      "日語",
+      "會話",
+      "旅遊日語",
+      "口說"
+    ],
+    "verifyText": "日文會話班",
+    "ai": {
+      "summary": "5 週的情境式日語會話：出入境海關、訂旅館、餐廳點餐、問路、購物等，透過角色扮演與正音練口說，很適合出國前惡補。",
+      "difficulty": 2,
+      "targets": [
+        "學過五十音的初學者",
+        "準備去日本旅遊的人"
+      ],
+      "topics": [
+        "出入境與海關",
+        "預訂旅館",
+        "餐廳點餐",
+        "問路與交通",
+        "娛樂與購物"
+      ],
+      "style": [
+        "情境會話",
+        "短期密集",
+        "口說導向"
+      ],
+      "duration": "6 支影片（5 週）"
+    }
+  },
+  {
+    "id": "ncku-jp-basic",
+    "subject": "日文",
+    "title": "日文初階班",
+    "instructor": "謝淑惠",
+    "school": "國立成功大學 通識中心",
+    "platform": "OCW",
+    "platformLabel": "成大 OCW",
+    "url": "https://i-ocw.ctld.ncku.edu.tw/site/course_content/FqqR_2S0hh9",
+    "fee": "free",
+    "year": 2023,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "日文",
+      "日語",
+      "五十音",
+      "發音",
+      "入門"
+    ],
+    "verifyText": "日文初階班",
+    "ai": {
+      "summary": "零基礎日語入門：從發音開始，循序學基本句型與日常會話，同時介紹日本生活文化，可接著上「日文會話班」。",
+      "difficulty": 1,
+      "targets": [
+        "完全零基礎的人",
+        "對日本文化有興趣的人"
+      ],
+      "topics": [
+        "日語發音",
+        "基本句型",
+        "日常生活會話",
+        "日本文化介紹"
+      ],
+      "style": [
+        "零基礎友善",
+        "文化導覽",
+        "短期課程"
+      ],
+      "duration": "5 支影片"
+    }
+  },
+  {
+    "id": "ncku-fr-basic",
+    "subject": "法文",
+    "title": "法文初階班",
+    "instructor": "林蜀媛",
+    "school": "國立成功大學 通識中心",
+    "platform": "OCW",
+    "platformLabel": "成大 OCW",
+    "url": "https://i-ocw.ctld.ncku.edu.tw/site/course_content/FpRTqT2_hhe",
+    "fee": "free",
+    "year": 2023,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "法文",
+      "法語",
+      "發音",
+      "入門",
+      "第二外語"
+    ],
+    "verifyText": "法文初階班",
+    "ai": {
+      "summary": "零基礎法語入門：從法語發音開始，循序學基本句型與日常生活會話，適合當第二外語的第一堂課。",
+      "difficulty": 1,
+      "targets": [
+        "零基礎的人",
+        "想選修第二外語的學生"
+      ],
+      "topics": [
+        "法語發音",
+        "基本句型",
+        "日常會話",
+        "法國文化介紹"
+      ],
+      "style": [
+        "零基礎友善",
+        "短期課程"
+      ],
+      "duration": "5 支影片"
+    }
+  },
+  {
+    "id": "ncku-fr-conv",
+    "subject": "法文",
+    "title": "法文會話班",
+    "instructor": "林蜀媛",
+    "school": "國立成功大學 通識中心",
+    "platform": "OCW",
+    "platformLabel": "成大 OCW",
+    "url": "https://i-ocw.ctld.ncku.edu.tw/site/course_content/F12pRrR1hiw",
+    "fee": "free",
+    "year": 2023,
+    "language": "zh",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "法文",
+      "法語",
+      "會話",
+      "旅遊",
+      "口說"
+    ],
+    "verifyText": "法文會話班",
+    "ai": {
+      "summary": "情境式法語會話，以旅遊、交通、住宿、飲食、購物等熱門話題練口說流暢度，適合上完初階班後接著學。",
+      "difficulty": 2,
+      "targets": [
+        "學過法語基礎的人",
+        "準備去法語區旅遊的人"
+      ],
+      "topics": [
+        "旅遊與交通",
+        "住宿",
+        "飲食",
+        "購物"
+      ],
+      "style": [
+        "情境會話",
+        "口說導向",
+        "短期課程"
+      ],
+      "duration": "數支影片（約 5 週）"
+    }
+  },
+  {
+    "id": "ntu-eng-writing",
+    "subject": "英文",
+    "title": "英文寫作基礎（學術英文）",
+    "instructor": "李維晏",
+    "school": "國立臺灣大學 寫作教學中心",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/102S212",
+    "fee": "free",
+    "year": 2014,
+    "language": "en",
+    "hasSlides": true,
+    "hasCode": false,
+    "keywords": [
+      "英文",
+      "英文寫作",
+      "學術寫作",
+      "文法",
+      "Academic Writing"
+    ],
+    "verifyText": "英文寫作基礎",
+    "ai": {
+      "summary": "台大寫作中心開給研究生的學術英文寫作，教常見修辭結構、段落與文章發展、文法功能與學術字彙，每週另有文法討論。",
+      "difficulty": 3,
+      "targets": [
+        "研究生或要寫英文論文的人",
+        "想打好學術寫作基礎的大學生"
+      ],
+      "topics": [
+        "常見修辭模式",
+        "段落與文章發展",
+        "文法功能",
+        "學術英文字彙"
+      ],
+      "style": [
+        "學術導向",
+        "附講義"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "102 學年度"
+  },
+  {
+    "id": "ntu-eng-reading",
+    "subject": "英文",
+    "title": "Reading to Connect：英文批判閱讀",
+    "instructor": "臺大寫作教學中心",
+    "school": "國立臺灣大學 寫作教學中心",
+    "platform": "OCW",
+    "platformLabel": "台大 OCW",
+    "url": "https://ocw.aca.ntu.edu.tw/courses/110S104",
+    "fee": "free",
+    "year": 2021,
+    "language": "en",
+    "hasSlides": false,
+    "hasCode": false,
+    "keywords": [
+      "英文",
+      "英文閱讀",
+      "批判性思考",
+      "SDGs",
+      "學術閱讀"
+    ],
+    "verifyText": "Reading to Connect",
+    "ai": {
+      "summary": "以聯合國永續發展目標（SDGs）相關新聞、學術文章與評論為素材，訓練更有效率且具批判性的英文學術閱讀。",
+      "difficulty": 3,
+      "targets": [
+        "想提升英文閱讀的大學生與研究生",
+        "準備讀英文原文書的人"
+      ],
+      "topics": [
+        "閱讀理解策略",
+        "字彙擴充",
+        "細讀分析",
+        "批判性反思"
+      ],
+      "style": [
+        "素材貼近時事",
+        "批判思考導向"
+      ],
+      "duration": "一學期"
+    },
+    "yearLabel": "110 學年度"
   }
 ]

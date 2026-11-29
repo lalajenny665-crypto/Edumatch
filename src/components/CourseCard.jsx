@@ -1,50 +1,53 @@
 import StarRating from './StarRating'
 
-// 科目圖示
-const SUBJECT_ICON = {
+// 科目圖示（卡片封面與側欄共用）
+export const SUBJECT_ICON = {
   計算機概論: '💻',
-  'Python 程式設計': '🐍',
+  程式設計: '🐍',
   微積分: '📈',
   線性代數: '🧮',
   統計學: '📊',
   機器學習: '🤖',
-  經濟學原理: '💹',
+  經濟學: '💹',
   會計學: '🧾',
-  刑法分則: '⚖️',
+  刑法: '⚖️',
   普通化學: '⚗️',
   普通物理: '🧲',
   電子學: '🔌',
   作業系統: '🖥️',
+  日文: '🗾',
+  法文: '🥐',
+  英文: '🔤',
 }
 
-// 依平台決定封面色塊（先比對 platformLabel，再比對 platform）
+// 封面：純色色塊（不用漸層），以低飽和中性色為主，少數深色做節奏
 const COVER_STYLE = {
-  '台大 OCW': 'from-amber-600 to-orange-800',
-  '清大 OCW': 'from-purple-600 to-fuchsia-800',
-  '陽明交大 OCW': 'from-sky-600 to-cyan-800',
-  '政大 OCW': 'from-emerald-600 to-teal-800',
-  'MIT OCW': 'from-slate-600 to-slate-900',
-  YouTube: 'from-red-500 to-rose-700',
-  Coursera: 'from-blue-500 to-indigo-700',
-  CS50: 'from-rose-700 to-red-900',
-  bilibili: 'from-pink-400 to-sky-500',
+  '台大 OCW': 'bg-[#1d1d1a]',
+  '清大 OCW': 'bg-[#e3e0ef]',
+  '陽明交大 OCW': 'bg-[#2c63b8]',
+  '政大 DKB': 'bg-[#dbe6dc]',
+  '成大 OCW': 'bg-[#e4e1da]',
+  '中央大學 NCUx': 'bg-[#d8e4f3]',
+  '宜大 OCW': 'bg-[#ebe2d2]',
+  'MIT OCW': 'bg-[#3b3b37]',
+  YouTube: 'bg-[#eadcdb]',
+  Coursera: 'bg-[#dde4f2]',
+  CS50: 'bg-[#6e2f2b]',
+  bilibili: 'bg-[#dfeaf3]',
 }
 
-function Tag({ children, tone = 'neutral' }) {
+function Chip({ children, tone = 'neutral' }) {
   const tones = {
-    neutral: 'bg-canvas text-ink border-line',
-    free: 'bg-emerald-50 text-emerald-700 border-emerald-200',
-    paid: 'bg-amber-50 text-amber-800 border-amber-200',
+    neutral: 'bg-surface text-body',
+    free: 'bg-brand-soft text-brand-ink',
   }
-  return <span className={`rounded-full border px-2.5 py-0.5 text-xs font-medium ${tones[tone]}`}>{children}</span>
+  return <span className={`rounded-full px-2.5 py-1 text-xs font-medium ${tones[tone]}`}>{children}</span>
 }
 
-function BackSection({ icon, title, children }) {
+function BackSection({ title, children }) {
   return (
     <div>
-      <h4 className="mb-1 text-xs font-semibold text-muted">
-        <span aria-hidden="true">{icon}</span> {title}
-      </h4>
+      <h4 className="text-eyebrow mb-1.5">{title}</h4>
       {children}
     </div>
   )
@@ -52,75 +55,101 @@ function BackSection({ icon, title, children }) {
 
 export default function CourseCard({ course }) {
   const { ai } = course
-  const cover = COVER_STYLE[course.platformLabel] ?? COVER_STYLE[course.platform] ?? 'from-gray-500 to-gray-700'
+  const cover = COVER_STYLE[course.platformLabel] ?? COVER_STYLE[course.platform] ?? 'bg-[#e4e1da]'
+  const yearText = course.yearLabel ?? course.year ?? '年份未標示'
 
   return (
-    <article className="flip-card h-[480px]" tabIndex={0} aria-label={`${course.title}，滑鼠移入或聚焦以查看 AI 剖析`}>
+    <article
+      className="flip-card h-[468px] rounded-[24px] focus-visible:ring-2 focus-visible:ring-ink/25"
+      tabIndex={0}
+      aria-label={`${course.title}，滑鼠移入或聚焦以查看 AI 剖析`}
+    >
       <div className="flip-card-inner">
         {/* ===== 正面 ===== */}
-        <div className="flip-card-face flex flex-col overflow-hidden rounded-2xl border border-line bg-surface shadow-sm">
-          <div className={`relative flex h-36 shrink-0 items-center justify-center bg-gradient-to-br ${cover}`}>
-            <span className="text-6xl drop-shadow" aria-hidden="true">
+        <div className="flip-card-face flex flex-col rounded-[24px] bg-card p-5">
+          <div className="flex items-center justify-between gap-3 text-[11px] font-medium tracking-[0.08em] text-muted">
+            <span className="truncate uppercase">{course.platformLabel}</span>
+            <span className="shrink-0">{yearText}</span>
+          </div>
+
+          <h3 className="mt-3 line-clamp-2 min-h-[2lh] text-[17px] font-semibold leading-snug tracking-[-0.01em] text-ink">
+            {course.title}
+          </h3>
+          <p className="mt-2.5 line-clamp-1 border-l-2 border-brand pl-3 text-sm text-body">
+            {course.instructor}
+            <span className="mx-1.5 text-muted">·</span>
+            {course.school}
+          </p>
+
+          <div className={`relative mt-4 grid h-36 shrink-0 place-items-center rounded-[16px] ${cover}`}>
+            <span className="text-5xl" aria-hidden="true">
               {SUBJECT_ICON[course.subject] ?? '📚'}
             </span>
-            <span className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-ink shadow">
-              {course.platformLabel}
-            </span>
-            <span className="absolute bottom-3 right-3 rounded-full bg-black/30 px-3 py-1 text-xs font-medium text-white backdrop-blur">
+            <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-2.5 py-1 text-xs font-medium text-ink">
               {course.subject}
             </span>
           </div>
 
-          <div className="flex flex-1 flex-col p-5">
-            <h3 className="line-clamp-2 text-lg font-bold leading-snug">{course.title}</h3>
-            <p className="mt-2 text-sm text-muted">
-              {course.instructor}
-              <span className="mx-1.5">·</span>
-              {course.school}
-            </p>
-
-            <div className="mt-4 flex flex-wrap gap-2">
-              <Tag tone={course.fee === 'free' ? 'free' : 'paid'}>{course.fee === 'free' ? '免費' : '付費（含證書費）'}</Tag>
-              <Tag>{course.yearLabel ?? course.year ?? '年份未標示'}</Tag>
-              <Tag>{course.language === 'zh' ? '中文' : '英文'}</Tag>
-            </div>
-            {course.feeNote && <p className="mt-2 text-xs text-muted">※ {course.feeNote}</p>}
-
-            <p className="mt-auto pt-4 text-center text-sm font-medium text-brand">鼠標移至卡片查看 AI 剖析 ↺</p>
+          <div className="mt-4 flex flex-wrap gap-1.5">
+            <Chip tone={course.fee === 'free' ? 'free' : 'neutral'}>
+              {course.fee === 'free' ? '免費' : '付費（含證書費）'}
+            </Chip>
+            <Chip>{course.language === 'zh' ? '中文授課' : '英文授課'}</Chip>
+            <Chip>難度 {ai.difficulty}/5</Chip>
           </div>
+          {course.feeNote && <p className="mt-2.5 line-clamp-2 text-xs leading-relaxed text-muted">※ {course.feeNote}</p>}
+
+          <p className="mt-auto flex items-center justify-between pt-3 text-xs text-muted">
+            <span>移到卡片上，看 AI 剖析</span>
+            <span aria-hidden="true">↺</span>
+          </p>
         </div>
 
         {/* ===== 背面 ===== */}
-        <div className="flip-card-face flip-card-back flex flex-col overflow-hidden rounded-2xl border border-brand/30 bg-surface shadow-lg">
-          <div className="flex-1 space-y-3 overflow-y-auto p-5">
-            <BackSection icon="🤖" title="AI 核心總結">
-              <p className="text-sm leading-relaxed text-ink">{ai.summary}</p>
-            </BackSection>
+        <div className="flip-card-face flip-card-back flex flex-col overflow-hidden rounded-[24px] border border-line bg-surface shadow-[0_18px_50px_-20px_rgba(27,27,24,0.28)]">
+          <div className="shrink-0 px-5 pt-5">
+            <p className="text-eyebrow flex items-center gap-2">
+              <span className="size-1.5 rounded-full bg-brand" aria-hidden="true" />
+              AI 剖析
+            </p>
+            <p className="mt-1.5 line-clamp-1 text-[15px] font-semibold text-ink">{course.title}</p>
+          </div>
 
-            <BackSection icon="⭐" title="難易度">
+          <div className="flex-1 space-y-4 overflow-y-auto px-5 py-4">
+            <p className="text-sm leading-relaxed text-body">{ai.summary}</p>
+
+            <BackSection title="難易度">
               <StarRating value={ai.difficulty} />
             </BackSection>
 
-            <BackSection icon="🎯" title="適合系所與對象">
-              <ul className="space-y-0.5 text-sm text-ink">
+            <BackSection title="適合對象">
+              <ul className="space-y-1 text-sm text-body">
                 {ai.targets.map((t) => (
-                  <li key={t}>・{t}</li>
+                  <li key={t} className="flex gap-2">
+                    <span className="text-muted" aria-hidden="true">
+                      —
+                    </span>
+                    {t}
+                  </li>
                 ))}
               </ul>
             </BackSection>
 
-            <BackSection icon="📚" title="核心單元">
-              <ul className="list-disc space-y-0.5 pl-5 text-sm text-ink">
-                {ai.topics.map((t) => (
-                  <li key={t}>{t}</li>
+            <BackSection title="核心單元">
+              <ol className="space-y-1 text-sm text-body">
+                {ai.topics.map((t, i) => (
+                  <li key={t} className="flex gap-2">
+                    <span className="w-4 shrink-0 tabular-nums text-muted">{i + 1}</span>
+                    {t}
+                  </li>
                 ))}
-              </ul>
+              </ol>
             </BackSection>
 
-            <BackSection icon="🎨" title="授課風格">
+            <BackSection title="授課風格">
               <div className="flex flex-wrap gap-1.5">
                 {ai.style.map((s) => (
-                  <span key={s} className="rounded-md bg-brand-soft px-2 py-0.5 text-xs font-medium text-brand">
+                  <span key={s} className="rounded-full bg-chip px-2.5 py-1 text-xs font-medium text-body">
                     {s}
                   </span>
                 ))}
@@ -128,17 +157,15 @@ export default function CourseCard({ course }) {
             </BackSection>
           </div>
 
-          <div className="flex shrink-0 items-center justify-between gap-3 border-t border-line px-5 py-3">
-            <span className="text-xs text-muted">
-              <span aria-hidden="true">⏱️</span> {ai.duration}
-            </span>
+          <div className="flex shrink-0 items-center justify-between gap-3 border-t border-line px-5 py-3.5">
+            <span className="line-clamp-1 text-xs text-muted">{ai.duration}</span>
             <a
               href={course.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 rounded-xl bg-brand px-4 py-2 text-sm font-semibold text-white shadow transition hover:brightness-110 focus:outline-none focus:ring-4 focus:ring-brand/30"
+              className="shrink-0 rounded-[14px] bg-brand px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-brand-strong focus:outline-none focus-visible:ring-2 focus-visible:ring-ink/30"
             >
-              🔗 前往課程 →
+              前往課程 →
             </a>
           </div>
         </div>
