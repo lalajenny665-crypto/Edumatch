@@ -1,16 +1,16 @@
 import { useMemo, useState } from 'react'
 import courses from './data/courses.json'
-import CourseCard, { SUBJECT_ICON } from './components/CourseCard'
+import CourseCard from './components/CourseCard'
 import Faq from './components/Faq'
 import FilterPanel from './components/FilterPanel'
 import Logo from './components/Logo'
 import SearchBar from './components/SearchBar'
+import SubjectIcon from './components/SubjectIcon'
 import { DEFAULT_FILTERS, filterCourses, isDefaultFilters } from './lib/filterCourses'
 
 // 依課程資料自動產生科目清單（依出現順序）與數量
 const SUBJECTS = [...new Set(courses.map((c) => c.subject))].map((name) => ({
   name,
-  icon: SUBJECT_ICON[name] ?? '📚',
   count: courses.filter((c) => c.subject === name).length,
 }))
 const POPULAR = [...SUBJECTS].sort((a, b) => b.count - a.count).slice(0, 8)
@@ -70,16 +70,16 @@ export default function App() {
               <Logo />
             </a>
             <div className="flex items-center gap-8">
-              <a href="#courses" className="text-[15px] font-medium text-ink transition hover:text-muted">
+              <a href="#courses" className="whitespace-nowrap text-[15px] font-medium text-ink transition hover:text-muted">
                 找課程
               </a>
-              <a href="#faq" className="text-[15px] font-medium text-ink transition hover:text-muted">
+              <a href="#faq" className="whitespace-nowrap text-[15px] font-medium text-ink transition hover:text-muted">
                 常見問題
               </a>
               <button
                 type="button"
                 onClick={scrollToCourses}
-                className="rounded-[16px] bg-brand px-5 py-3 text-[15px] font-semibold text-ink transition hover:bg-brand-strong"
+                className="whitespace-nowrap rounded-[16px] bg-brand px-5 py-3 text-[15px] font-semibold text-ink transition hover:bg-brand-strong"
               >
                 開始找課 →
               </button>
@@ -219,14 +219,14 @@ export default function App() {
             從收錄最多的科目挑一個，同一科一次比較好幾個學校、好幾位老師的版本。
           </p>
           <div className="mt-10 flex flex-wrap gap-2.5">
-            {POPULAR.map(({ name, icon, count }) => (
+            {POPULAR.map(({ name, count }) => (
               <button
                 key={name}
                 type="button"
                 onClick={() => searchFor(name)}
                 className="inline-flex items-center gap-2 rounded-[14px] bg-surface px-4 py-3 text-[15px] font-medium text-ink transition hover:bg-white"
               >
-                <span aria-hidden="true">{icon}</span>
+                <SubjectIcon subject={name} className="size-5 [--accent:var(--color-brand)] [--tile:var(--color-surface)]" />
                 {name}
                 <span className="text-sm text-muted">{count}</span>
               </button>

@@ -1,3 +1,4 @@
+import SubjectIcon from './SubjectIcon'
 import { DEFAULT_FILTERS, FEE_OPTIONS, LANGUAGE_OPTIONS, YEAR_OPTIONS, filterCourses } from '../lib/filterCourses'
 
 // 側欄的一列：左邊小方塊＋文字，右邊數量；選取時整列變成灰底粗體
@@ -62,7 +63,7 @@ export default function FilterPanel({ courses, subjects, filters, onChange, onRe
   )
 
   return (
-    <aside className="border-line p-5 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:border-r">
+    <aside className="border-line p-5 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:border-r [scrollbar-width:thin] [scrollbar-color:var(--color-line)_transparent]">
       {/* 瀏覽：全部課程＋科目清單（點選＝搜尋該科目） */}
       <Section title="瀏覽">
         <button
@@ -77,7 +78,7 @@ export default function FilterPanel({ courses, subjects, filters, onChange, onRe
       </Section>
 
       <Section title="科目">
-        {subjects.map(({ name, icon, count }) => {
+        {subjects.map(({ name, count }) => {
           const active = filters.query === name
           return (
             <button
@@ -88,9 +89,10 @@ export default function FilterPanel({ courses, subjects, filters, onChange, onRe
               className={`${ROW} ${active ? ROW_ACTIVE : ''}`}
             >
               <span className="flex items-center gap-3">
-                <span className="w-4 text-center text-sm" aria-hidden="true">
-                  {icon}
-                </span>
+                <SubjectIcon
+                  subject={name}
+                  className={`size-[18px] shrink-0 text-ink ${active ? '[--tile:var(--color-chip)]' : '[--tile:var(--color-surface)]'}`}
+                />
                 {name}
               </span>
               <Count n={count} />

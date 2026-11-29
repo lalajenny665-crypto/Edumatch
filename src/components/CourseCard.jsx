@@ -1,40 +1,27 @@
 import StarRating from './StarRating'
 
-// 科目圖示（卡片封面與側欄共用）
-export const SUBJECT_ICON = {
-  計算機概論: '💻',
-  程式設計: '🐍',
-  微積分: '📈',
-  線性代數: '🧮',
-  統計學: '📊',
-  機器學習: '🤖',
-  經濟學: '💹',
-  會計學: '🧾',
-  刑法: '⚖️',
-  普通化學: '⚗️',
-  普通物理: '🧲',
-  電子學: '🔌',
-  作業系統: '🖥️',
-  日文: '🗾',
-  法文: '🥐',
-  英文: '🔤',
-}
+import SubjectIcon from './SubjectIcon'
 
-// 封面：純色色塊（不用漸層），以低飽和中性色為主，少數深色做節奏
+// 封面色：依「開課平台」分配，同平台同色。
+// 課程多的平台用淺色（維持畫面以淺色為主），深色只留給課程少的平台當點綴（約佔 1 成）。
+// 所有顏色都是低飽和、偏暖的色調，深色也刻意調淺，避免和整體米白基調衝突。
 const COVER_STYLE = {
-  '台大 OCW': 'bg-[#1d1d1a]',
-  '清大 OCW': 'bg-[#e3e0ef]',
-  '陽明交大 OCW': 'bg-[#2c63b8]',
-  '政大 DKB': 'bg-[#dbe6dc]',
-  '成大 OCW': 'bg-[#e4e1da]',
-  '中央大學 NCUx': 'bg-[#d8e4f3]',
-  '宜大 OCW': 'bg-[#ebe2d2]',
-  'MIT OCW': 'bg-[#3b3b37]',
-  YouTube: 'bg-[#eadcdb]',
-  Coursera: 'bg-[#dde4f2]',
-  CS50: 'bg-[#6e2f2b]',
-  bilibili: 'bg-[#dfeaf3]',
+  // 淺色（課程數多）
+  '台大 OCW': { bg: '#e3ddcf' },       // 暖米
+  '陽明交大 OCW': { bg: '#d9e3ee' },   // 霧藍
+  '清大 OCW': { bg: '#e1dded' },       // 淡紫
+  '成大 OCW': { bg: '#ebe0cc' },       // 沙色
+  '政大 DKB': { bg: '#d9e4d7' },       // 鼠尾草綠
+  '宜大 OCW': { bg: '#eadbe2' },       // 乾燥玫瑰
+  Coursera: { bg: '#d8e5e4' },         // 霧青
+  YouTube: { bg: '#eedad3' },          // 淡陶土
+  bilibili: { bg: '#d9e8ef' },         // 淡天藍
+  // 深色點綴（課程數少），已調淺、降低飽和
+  'MIT OCW': { bg: '#5c5a54', dark: true },        // 暖石墨（原近黑）
+  '中央大學 NCUx': { bg: '#6f8bb5', dark: true },  // 灰藍（原深藍）
+  CS50: { bg: '#a9766b', dark: true },             // 陶土紅（原深紅）
 }
+const DEFAULT_COVER = { bg: '#e3ddcf' }
 
 function Chip({ children, tone = 'neutral' }) {
   const tones = {
@@ -55,12 +42,12 @@ function BackSection({ title, children }) {
 
 export default function CourseCard({ course }) {
   const { ai } = course
-  const cover = COVER_STYLE[course.platformLabel] ?? COVER_STYLE[course.platform] ?? 'bg-[#e4e1da]'
+  const cover = COVER_STYLE[course.platformLabel] ?? COVER_STYLE[course.platform] ?? DEFAULT_COVER
   const yearText = course.yearLabel ?? course.year ?? '年份未標示'
 
   return (
     <article
-      className="flip-card h-[468px] rounded-[24px] focus-visible:ring-2 focus-visible:ring-ink/25"
+      className="flip-card h-[452px] rounded-[24px] focus-visible:ring-2 focus-visible:ring-ink/25"
       tabIndex={0}
       aria-label={`${course.title}，滑鼠移入或聚焦以查看 AI 剖析`}
     >
@@ -81,10 +68,11 @@ export default function CourseCard({ course }) {
             {course.school}
           </p>
 
-          <div className={`relative mt-4 grid h-36 shrink-0 place-items-center rounded-[16px] ${cover}`}>
-            <span className="text-5xl" aria-hidden="true">
-              {SUBJECT_ICON[course.subject] ?? '📚'}
-            </span>
+          <div
+            className={`relative mt-4 grid h-36 shrink-0 place-items-center rounded-[16px] ${cover.dark ? 'text-[#fafaf8]' : 'text-ink'}`}
+            style={{ backgroundColor: cover.bg, '--tile': cover.bg }}
+          >
+            <SubjectIcon subject={course.subject} className="size-16" />
             <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-2.5 py-1 text-xs font-medium text-ink">
               {course.subject}
             </span>
