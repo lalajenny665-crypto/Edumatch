@@ -49,6 +49,7 @@ function scrollToCourses() {
 export default function App() {
   const [filters, setFilters] = useState(DEFAULT_FILTERS)
   const [heroQuery, setHeroQuery] = useState('')
+  const [showFilters, setShowFilters] = useState(false) // 手機版：篩選面板展開／收合
   const results = useMemo(() => filterCourses(courses, filters), [filters])
   const resetFilters = () => setFilters(DEFAULT_FILTERS)
   const searchFor = (query) => {
@@ -65,21 +66,21 @@ export default function App() {
       <div className="mx-3 mt-3 rounded-[32px] bg-surface pb-20">
         {/* 浮動膠囊導覽列 */}
         <header className="sticky top-3 z-30 px-3 pt-3">
-          <nav className="mx-auto flex max-w-5xl items-center justify-between rounded-[24px] border border-line bg-surface/90 py-3 pl-6 pr-3 backdrop-blur">
+          <nav className="mx-auto flex max-w-5xl items-center justify-between rounded-[24px] border border-line bg-surface/90 py-2.5 pl-4 pr-2.5 backdrop-blur sm:py-3 sm:pl-6 sm:pr-3">
             <a href="#top" aria-label="EduMatch 首頁">
               <Logo />
             </a>
-            <div className="flex items-center gap-8">
-              <a href="#courses" className="whitespace-nowrap text-[15px] font-medium text-ink transition hover:text-muted">
+            <div className="flex items-center gap-4 sm:gap-8">
+              <a href="#courses" className="hidden whitespace-nowrap text-[15px] sm:inline font-medium text-ink transition hover:text-muted">
                 找課程
               </a>
-              <a href="#faq" className="whitespace-nowrap text-[15px] font-medium text-ink transition hover:text-muted">
+              <a href="#faq" className="hidden whitespace-nowrap text-[15px] sm:inline font-medium text-ink transition hover:text-muted">
                 常見問題
               </a>
               <button
                 type="button"
                 onClick={scrollToCourses}
-                className="whitespace-nowrap rounded-[16px] bg-brand px-5 py-3 text-[15px] font-semibold text-ink transition hover:bg-brand-strong"
+                className="whitespace-nowrap rounded-[14px] bg-brand px-4 py-2.5 text-sm font-semibold sm:rounded-[16px] sm:px-5 sm:py-3 sm:text-[15px] text-ink transition hover:bg-brand-strong"
               >
                 開始找課 →
               </button>
@@ -88,24 +89,24 @@ export default function App() {
         </header>
 
         {/* 主視覺 */}
-        <section id="top" className="mx-auto max-w-4xl px-6 pb-6 pt-24 text-center">
+        <section id="top" className="mx-auto max-w-4xl px-5 pb-6 pt-14 text-center sm:px-6 sm:pt-24">
           <span className="inline-flex items-center gap-2 rounded-[10px] bg-chip px-3 py-1.5 text-sm font-semibold text-ink">
             <span aria-hidden="true">✦</span> 選課前的 AI 剖析
           </span>
-          <h1 className="text-display mt-7 text-[56px] sm:text-[76px]">
+          <h1 className="text-display mt-7 text-[34px] sm:text-[76px]">
             選課前，先看懂
             <br />
-            <span className="mr-2 inline-block rounded-[22px] bg-brand px-4 pb-1">這門課</span>
+            <span className="mr-2 inline-block rounded-[14px] bg-brand px-2.5 pb-0.5 sm:rounded-[22px] sm:px-4 sm:pb-1">這門課</span>
             適不適合你
           </h1>
-          <p className="mx-auto mt-7 max-w-xl text-lg leading-relaxed text-muted">
+          <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-muted sm:mt-7 sm:text-lg">
             統整台灣各大學開放式課程與 MIT、Coursera 的完整大學課程，
             <br className="hidden sm:block" />
             AI 幫你剖析難易度、適合對象與授課風格。
           </p>
 
           <form
-            className="mx-auto mt-10 flex max-w-lg items-center rounded-[20px] border border-line bg-surface p-2"
+            className="mx-auto mt-8 flex max-w-lg items-center sm:mt-10 rounded-[20px] border border-line bg-surface p-2"
             onSubmit={(e) => {
               e.preventDefault()
               searchFor(heroQuery.trim())
@@ -135,17 +136,33 @@ export default function App() {
         </section>
 
         {/* 工作區：側欄篩選＋搜尋＋卡片 */}
+        <div className="mt-14 px-3 sm:mt-20">
         <section
           id="courses"
-          className="mx-auto mt-20 max-w-[1320px] scroll-mt-24 rounded-[28px] border border-line bg-surface"
+          className="mx-auto max-w-[1320px] scroll-mt-24 rounded-[24px] border border-line bg-surface sm:rounded-[28px]"
         >
-          <div className="flex h-16 items-center justify-between border-b border-line px-6">
+          <div className="flex h-16 items-center justify-between border-b border-line px-4 sm:px-6">
             <Logo size="sm" />
-            <span className="rounded-[10px] bg-chip px-3 py-1.5 text-xs font-medium text-body">資料更新：2026 年 11 月</span>
+            <span className="hidden rounded-[10px] bg-chip px-3 py-1.5 text-xs font-medium text-body sm:inline">
+              資料更新：2026 年 11 月
+            </span>
+            {/* 手機、平板：篩選面板預設收合，用這個按鈕展開 */}
+            <button
+              type="button"
+              onClick={() => setShowFilters((v) => !v)}
+              aria-expanded={showFilters}
+              aria-controls="filter-panel"
+              className="rounded-[12px] bg-chip px-3.5 py-2 text-sm font-medium text-ink transition hover:bg-line lg:hidden"
+            >
+              {showFilters ? '收合篩選' : '篩選與科目'}
+              {!isDefaultFilters(filters) && <span className="ml-1.5 inline-block size-2 rounded-full bg-brand" aria-label="已套用篩選" />}
+            </button>
           </div>
 
           <div className="grid lg:grid-cols-[272px_1fr]">
             <FilterPanel
+              id="filter-panel"
+              className={showFilters ? 'block border-b' : 'hidden'}
               courses={courses}
               subjects={SUBJECTS}
               filters={filters}
@@ -154,7 +171,7 @@ export default function App() {
               canReset={!isDefaultFilters(filters)}
             />
 
-            <div className="min-w-0 px-8 pb-12 pt-8" aria-live="polite">
+            <div className="min-w-0 px-4 pb-12 pt-6 sm:px-8 sm:pt-8" aria-live="polite">
               <SearchBar value={filters.query} onChange={(query) => setFilters({ ...filters, query })} />
               <p className="mt-4 px-1 text-[15px] text-body">
                 {results.length > 0
@@ -167,7 +184,11 @@ export default function App() {
                   <h2 className="text-2xl font-extrabold tracking-[-0.03em] text-ink">
                     {filters.query ? `「${filters.query}」的課程` : '所有課程'}
                   </h2>
-                  <p className="mt-1.5 text-sm text-muted">把滑鼠移到卡片上翻面，看 AI 怎麼剖析這門課</p>
+                  <p className="mt-1.5 text-sm text-muted">
+                    <span className="[@media(hover:none)]:hidden">把滑鼠移到卡片上翻面</span>
+                    <span className="hidden [@media(hover:none)]:inline">點一下卡片翻面</span>
+                    ，看 AI 怎麼剖析這門課
+                  </p>
                 </div>
               </div>
 
@@ -193,18 +214,22 @@ export default function App() {
             </div>
           </div>
         </section>
+        </div>
       </div>
 
       {/* ===== 常見問題 ===== */}
-      <section id="faq" className="scroll-mt-24 px-6 py-28">
+      <section id="faq" className="scroll-mt-24 px-4 py-20 sm:px-6 sm:py-28">
         <div className="mb-14 text-center">
-          <h2 className="text-display inline-flex items-center gap-4 text-5xl">
-            <span className="grid size-14 place-items-center rounded-[16px] bg-brand text-2xl" aria-hidden="true">
+          <h2 className="text-display inline-flex items-center gap-3 text-3xl sm:gap-4 sm:text-5xl">
+            <span
+              className="grid size-10 shrink-0 place-items-center rounded-[12px] bg-brand text-xl sm:size-14 sm:rounded-[16px] sm:text-2xl"
+              aria-hidden="true"
+            >
               ?
             </span>
             選課前，你可能想問
           </h2>
-          <p className="mx-auto mt-5 max-w-lg text-lg leading-relaxed text-muted">
+          <p className="mx-auto mt-5 max-w-lg text-base leading-relaxed text-muted sm:text-lg">
             把一學期交給一門課之前，先弄清楚這些。
           </p>
         </div>
@@ -212,10 +237,10 @@ export default function App() {
       </section>
 
       {/* ===== 綠色行動區塊 ===== */}
-      <section className="mx-3 rounded-[32px] bg-brand px-8 py-24 sm:px-20">
+      <section className="mx-3 rounded-[28px] bg-brand px-6 py-16 sm:rounded-[32px] sm:px-20 sm:py-24">
         <div className="mx-auto max-w-5xl">
-          <h2 className="text-display text-5xl">不知道從哪開始？</h2>
-          <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink/75">
+          <h2 className="text-display text-3xl sm:text-5xl">不知道從哪開始？</h2>
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-ink/75 sm:text-lg">
             從收錄最多的科目挑一個，同一科一次比較好幾個學校、好幾位老師的版本。
           </p>
           <div className="mt-10 flex flex-wrap gap-2.5">
@@ -237,6 +262,14 @@ export default function App() {
 
       <footer className="mx-auto flex max-w-5xl flex-col items-center gap-3 px-6 py-14 text-center">
         <Logo size="sm" />
+        <a
+          href="https://forms.gle/KauLMD1q1W4bzG229"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-2 rounded-[12px] bg-chip px-4 py-2.5 text-sm font-medium text-ink transition hover:bg-line"
+        >
+          連結打不開或資訊有誤？回報課程問題 →
+        </a>
         <p className="text-xs leading-relaxed text-muted">
           AI 剖析內容由 Claude 根據各課程公開資訊整理（2026 年 11 月），僅供參考；課程內容、費用與連結請以原平台為準。
         </p>

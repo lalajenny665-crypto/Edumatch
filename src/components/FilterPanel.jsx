@@ -41,7 +41,7 @@ function OptionRow({ type, name, checked, onChange, label, count }) {
   )
 }
 
-export default function FilterPanel({ courses, subjects, filters, onChange, onReset, canReset }) {
+export default function FilterPanel({ id, className = '', courses, subjects, filters, onChange, onReset, canReset }) {
   const set = (key, value) => onChange({ ...filters, [key]: value })
   // 每個選項旁的數字：只套用該選項時會有幾門課（跟目前其他篩選無關，數字固定不跳動）
   const countFor = (key, value) => filterCourses(courses, { ...DEFAULT_FILTERS, [key]: value }).length
@@ -63,7 +63,7 @@ export default function FilterPanel({ courses, subjects, filters, onChange, onRe
   )
 
   return (
-    <aside className="border-line p-5 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:border-r [scrollbar-width:thin] [scrollbar-color:var(--color-line)_transparent]">
+    <aside id={id} className={`${className} border-line p-5 lg:sticky lg:block lg:border-b-0 lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:self-start lg:overflow-y-auto lg:border-r [scrollbar-width:thin] [scrollbar-color:var(--color-line)_transparent]`}>
       {/* 瀏覽：全部課程＋科目清單（點選＝搜尋該科目） */}
       <Section title="瀏覽">
         <button

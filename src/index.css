@@ -68,10 +68,17 @@ body {
   transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
 }
 
-/* 滑鼠移入，或用鍵盤 Tab 進入卡片時翻到背面 */
-.flip-card:hover .flip-card-inner,
+/* 電腦：滑鼠移入翻到背面（只在有滑鼠的裝置生效，避免手機點完卡在背面） */
+@media (hover: hover) {
+  .flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+  }
+}
+
+/* 用鍵盤 Tab 進入卡片，或手機點一下卡片（加上 is-flipped）時翻到背面 */
 .flip-card:focus-visible .flip-card-inner,
-.flip-card:has(:focus-visible) .flip-card-inner {
+.flip-card:has(:focus-visible) .flip-card-inner,
+.flip-card.is-flipped .flip-card-inner {
   transform: rotateY(180deg);
 }
 

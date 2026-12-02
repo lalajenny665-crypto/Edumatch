@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import StarRating from './StarRating'
 
 import SubjectIcon from './SubjectIcon'
@@ -44,12 +45,21 @@ export default function CourseCard({ course }) {
   const { ai } = course
   const cover = COVER_STYLE[course.platformLabel] ?? COVER_STYLE[course.platform] ?? DEFAULT_COVER
   const yearText = course.yearLabel ?? course.year ?? '年份未標示'
+  const [flipped, setFlipped] = useState(false)
+
+  // 手機、平板（沒有滑鼠的裝置）：點一下卡片翻面，再點一下翻回來；點到「前往課程」則正常開連結
+  const handleClick = (e) => {
+    if (!window.matchMedia('(hover: none)').matches) return
+    if (e.target.closest('a')) return
+    setFlipped((f) => !f)
+  }
 
   return (
     <article
-      className="flip-card h-[452px] rounded-[24px] focus-visible:ring-2 focus-visible:ring-ink/25"
+      className={`flip-card h-[452px] rounded-[24px] focus-visible:ring-2 focus-visible:ring-ink/25 ${flipped ? 'is-flipped' : ''}`}
       tabIndex={0}
-      aria-label={`${course.title}，滑鼠移入或聚焦以查看 AI 剖析`}
+      onClick={handleClick}
+      aria-label={`${course.title}，點一下或滑鼠移入以查看 AI 剖析`}
     >
       <div className="flip-card-inner">
         {/* ===== 正面 ===== */}
@@ -88,7 +98,8 @@ export default function CourseCard({ course }) {
           {course.feeNote && <p className="mt-2.5 line-clamp-2 text-xs leading-relaxed text-muted">※ {course.feeNote}</p>}
 
           <p className="mt-auto flex items-center justify-between pt-3 text-xs text-muted">
-            <span>移到卡片上，看 AI 剖析</span>
+            <span className="[@media(hover:none)]:hidden">移到卡片上，看 AI 剖析</span>
+            <span className="hidden [@media(hover:none)]:inline">點一下卡片，看 AI 剖析</span>
             <span aria-hidden="true">↺</span>
           </p>
         </div>
@@ -99,6 +110,7 @@ export default function CourseCard({ course }) {
             <p className="text-eyebrow flex items-center gap-2">
               <span className="size-1.5 rounded-full bg-brand" aria-hidden="true" />
               AI 剖析
+              <span className="ml-auto hidden tracking-normal normal-case [@media(hover:none)]:inline">點一下翻回正面 ↺</span>
             </p>
             <p className="mt-1.5 line-clamp-1 text-[15px] font-semibold text-ink">{course.title}</p>
           </div>
